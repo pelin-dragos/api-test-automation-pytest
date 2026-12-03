@@ -1,0 +1,78 @@
+# Minimal stack of the Toolshop application, for API testing only:
+# API (php-fpm) + web server (nginx) + database. The Angular UI, cron, phpMyAdmin and
+# mailcatcher services of the upstream project are left out on purpose.
+#
+# The upstream sources are cloned by scripts/toolshop.py into .toolshop/ at a pinned tag.
+# Do not run this file by hand; use `python scripts/toolshop.py up`.
+name: toolshop-under-test
+
+x-api-environment: &api-environment
+  PHP_OPCACHE_VALIDATE_TIMESTAMPS: "1"
+  DB_PORT: "3306"
+  DB_HOST: mariadb
+  host: localhost
+  DISABLE_LOGGING: "false"
+
+services:
+  mariadb:
+    image: yobasystems/alpine-mariadb:10.6.11
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_USER: user
+      MYSQL_PASSWORD: root
+      MYSQL_DATABASE: toolshop
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -proot --silent"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+
+  laravel-api:
+    build:
+      context: ${TOOLSHOP_DIR:-../.toolshop}/_docker
+      dockerfile: api.docker
+      target: development
+    working_dir: /var/www
+    environment: *api-environment
+    volumes:
+      - ${TOOLSHOP_DIR:-../.toolshop}/sprint5/API:/var/www
+    depends_on:
+      mariadb:
+        condition: service_healthy
+
+  web:
+    build:
+      context: ${TOOLSHOP_DIR:-../.toolshop}/_docker
+      dockerfile: web.docker
+    ports:
+      - "8091:80"
+    volumes:
+      - ${TOOLSHOP_DIR:-../.toolshop}/sprint5/API:/var/www:ro
+    depends_on:
+      - laravel-api
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q --spider http://127.0.0.1/status || exit 1"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+
+  # Catches the e-mails the application sends (registration sends one, so the API fails
+  # without an SMTP server). Its web UI and API on :1080 let tests read those e-mails.
+  mailcatcher:
+    image: dockage/mailcatcher:0.9.0
+    ports:
+      - "1080:1080"
+
+  # One-off job: installs the PHP dependencies. Run with `--profile setup`.
+  composer:
+    profiles: ["setup"]
+    image: composer:2.6.6
+    working_dir: /var/www
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - >-
+        composer install --no-dev --optimize-autoloader --no-interaction
+        --ignore-platform-req=ext-ffi
+        && chmod -R a+rwX storage bootstrap/cache
+    volumes:
+      - ${TOOLSHOP_DIR:-../.toolshop}/sprint5/API:/var/www
