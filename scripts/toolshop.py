@@ -78,15 +78,18 @@ def wait_until_ready() -> None:
 
 
 def up() -> None:
-    fetch()
-    compose("build")
-    compose("--profile", "setup", "run", "--rm", "composer")
-    compose("up", "-d", "--wait")
-    reset()
-    wait_until_ready()
+    """Start everything, in the order the pieces depend on each other."""
+    fetch()  # sources at the pinned tag and commit
+    compose("build")  # PHP and nginx images
+    compose("--profile", "setup", "run", "--rm", "composer")  # PHP libraries, once
+    compose("up", "-d", "--wait")  # `--wait` blocks until every healthcheck passes
+    reset()  # known data before the first test
+    wait_until_ready()  # last guard: the API itself answers, not only the containers
 
 
 def down() -> None:
+    # `--volumes` deletes the database, so the next start is clean; `--remove-orphans` removes
+    # containers left by an earlier compose file.
     compose("down", "--volumes", "--remove-orphans")
 
 
