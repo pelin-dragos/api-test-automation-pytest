@@ -1,0 +1,20 @@
+{
+  "headers": {
+    "host": "localhost:8091",
+    "accept-encoding": "gzip, deflate",
+    "connection": "keep-alive",
+    "user-agent": "python-httpx/0.29.0",
+    "accept": "application/json",
+    "content-length": "163",
+    "content-type": "application/json"
+  },
+  "body": {
+    "payment_method": "credit-card",
+    "payment_details": {
+      "credit_card_number": "1111-2222-3333-4444",
+      "expiration_date": "12/35",
+      "cvv": "123",
+      "card_holder_name": "Jane Doe"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Thu, 03 Dec 2026 15:56:34 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 5,
+    "data": [
+      {
+        "id": "01M8Y9XDFQ204N3KYQ5SRVS7NM",
+        "name": "Washers",
+        "description": "Nullam aliquam a odio tristique facilisis. Maecenas rhoncus eleifend nulla, in laoreet felis convallis vel. Praesent ultricies tincidunt arcu. Nam eleifend consequat tempor. Aenean consectetur semper quam, ac gravida odio scelerisque pharetra. Nam eu sem non mi hendrerit semper nec nec mauris. Praesent at metus nec eros egestas dictum. Quisque quis massa diam. Aenean consequat sem at lorem vestibulum, et volutpat sem imperdiet. Nulla facilisi.",
+        "price": 3.55,
+        "is_location_offer": false,
+        "is_rental": false,
+        "co2_rating": "C",
+        "in_stock": true,
+        "is_eco_friendly": false,
+        "product_image": {
+          "id": "01M8Y9XDEYVPERD728VEHXRM8M",
+          "by_name": "Robert Ruggiero",
+          "by_url": "https://unsplash.com/@robert2301",
+          "source_name": "Unsplash",
+          "source_url": "https://unsplash.com/photos/a-pile-of-different-colored-washers-sitting-on-top-of-a-table-oY6774he6GQ",
+          "file_name": "fasteners06.avif",
+          "title": "Washers"
+        },
+        "category": {
+          "id": "01M8Y9XDEW8SZVH2AYJNFC5MX1",
+          "name": "Fasteners",
+          "slug": "fasteners"
+        },
+        "brand": {
+          "id": "01M8Y9XD860G108TG11R2443JR",
+          "name": "ForgeFlex Tools"
+        }
+      },
+      {
+        "id": "01M8Y9XDFRRF32NVM9GSRP1GJW",
+        "name": "Drawer Tool Cabinet",
+        "description": "Curabitur gravida scelerisque mauris maximus fringilla... [11049 more chars]

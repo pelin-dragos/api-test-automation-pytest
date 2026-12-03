@@ -1,0 +1,13 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Thu, 03 Dec 2026 15:56:35 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": null
+}

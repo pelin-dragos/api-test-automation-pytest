@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "host": "localhost:8091",
+    "accept-encoding": "gzip, deflate",
+    "connection": "keep-alive",
+    "user-agent": "python-httpx/0.29.0",
+    "accept": "application/json",
+    "content-length": "59",
+    "content-type": "application/json"
+  },
+  "body": {
+    "payment_method": "buy-now-pay-later",
+    "payment_details": {}
+  }
+}

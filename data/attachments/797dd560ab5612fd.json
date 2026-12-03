@@ -1,0 +1,18 @@
+{
+  "headers": {
+    "host": "localhost:8091",
+    "accept-encoding": "gzip, deflate",
+    "connection": "keep-alive",
+    "user-agent": "python-httpx/0.29.0",
+    "accept": "application/json",
+    "content-length": "103",
+    "content-type": "application/json"
+  },
+  "body": {
+    "payment_method": "bank-transfer",
+    "payment_details": {
+      "bank_name": "ING Bank",
+      "account_number": "123456"
+    }
+  }
+}

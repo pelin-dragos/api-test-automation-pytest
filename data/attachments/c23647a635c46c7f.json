@@ -1,0 +1,12 @@
+{
+  "headers": {
+    "host": "localhost:8091",
+    "accept": "application/json",
+    "content-length": "68",
+    "content-type": "application/json"
+  },
+  "body": {
+    "email": "admin@practicesoftwaretesting.com",
+    "password": "***"
+  }
+}

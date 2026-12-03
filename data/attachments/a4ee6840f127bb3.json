@@ -1,0 +1,38 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Thu, 03 Dec 2026 15:56:34 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 2,
+    "data": [
+      {
+        "id": "01M8Y9XDF9NXTXHZK24DRD0ZGH",
+        "name": "Sledgehammer",
+        "description": "Mauris sodales ligula vel mi sagittis, vel lobortis orci accumsan. Donec enim velit, lobortis sit amet dignissim vitae, molestie vitae libero. Curabitur ultrices interdum pellentesque. Nullam feugiat sagittis mi, sed hendrerit erat finibus cursus. Morbi mollis nulla ac metus posuere faucibus. Ut at purus turpis. Aliquam erat volutpat. Mauris euismod lacus pulvinar, aliquam erat non, laoreet turpis. Nunc sagittis tellus sed purus mattis lobortis. Vivamus venenatis ut lorem at finibus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Suspendisse mi felis, luctus tristique vulputate nec, auctor quis erat. Nulla eget massa vel massa bibendum vulputate. Interdum et malesuada fames ac ante ipsum primis in faucibus. Ut lacus felis, egestas ac hendrerit at, posuere venenatis quam.",
+        "price": 17.75,
+        "is_location_offer": false,
+        "is_rental": false,
+        "co2_rating": "D",
+        "in_stock": true,
+        "is_eco_friendly": false,
+        "product_image": {
+          "id": "01M8Y9XDEYVPERD728VEHXRM7F",
+          "by_name": "Fausto Marqués",
+          "by_url": "https://unsplash.com/@faustomarques",
+          "source_name": "Unsplash",
+          "source_url": "https://unsplash.com/photos/A9dq-L3zzHA",
+          "file_name": "hammer05.avif",
+          "title": "Hammer"
+        },
+        "category": {
+          "id": "01M8Y9XDEV4XV6ZSEMH2ZMFQFM",
+          "name": "Hammer",
+          ... [13624 more chars]

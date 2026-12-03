@@ -1,0 +1,67 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Thu, 03 Dec 2026 15:56:17 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": [
+    {
+      "id": "01M8Y9XDES6V6QA1T807GDHY5P",
+      "name": "Hand Tools",
+      "slug": "hand-tools",
+      "parent_id": null,
+      "sub_categories": [
+        {
+          "id": "01M8Y9XDEV4XV6ZSEMH2ZMFQFM",
+          "name": "Hammer",
+          "slug": "hammer",
+          "parent_id": "01M8Y9XDES6V6QA1T807GDHY5P",
+          "sub_categories": []
+        },
+        {
+          "id": "01M8Y9XDEV4XV6ZSEMH2ZMFQFN",
+          "name": "Hand Saw",
+          "slug": "hand-saw",
+          "parent_id": "01M8Y9XDES6V6QA1T807GDHY5P",
+          "sub_categories": []
+        },
+        {
+          "id": "01M8Y9XDEW8SZVH2AYJNFC5MWM",
+          "name": "Wrench",
+          "slug": "wrench",
+          "parent_id": "01M8Y9XDES6V6QA1T807GDHY5P",
+          "sub_categories": []
+        },
+        {
+          "id": "01M8Y9XDEW8SZVH2AYJNFC5MWN",
+          "name": "Screwdriver",
+          "slug": "screwdriver",
+          "parent_id": "01M8Y9XDES6V6QA1T807GDHY5P",
+          "sub_categories": []
+        },
+        {
+          "id": "01M8Y9XDEW8SZVH2AYJNFC5MWP",
+          "name": "Pliers",
+          "slug": "pliers",
+          "parent_id": "01M8Y9XDES6V6QA1T807GDHY5P",
+          "sub_categories": []
+        },
+        {
+          "id": "01M8Y9XDEW8SZVH2AYJNFC5MWQ",
+          "name": "Chisels",
+          "slug": "chisels",
+          "parent_id": "01M8Y9XDES6V6QA1T807GDHY5P",
+          "sub_categories": []
+        },
+        {
+          "id": "01M8Y9XDEW8SZVH2AYJNFC5MWR",
+          "name": "Measures",
+          "slug": "measures",
+          "parent_id": "01M8Y9XDES6V6QA1T807GDHY5P",
+          "sub_categories": [... [2270 more chars]
