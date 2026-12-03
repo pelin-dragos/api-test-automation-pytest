@@ -1,0 +1,22 @@
+name: Flaky or quarantined test
+description: A test that gives different results for the same code
+labels: [flaky]
+body:
+  - type: input
+    id: test
+    attributes:
+      label: Test ID and name
+      placeholder: "INV-027 test_another_customer_cannot_change_an_invoice"
+    validations: { required: true }
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Links to the runs that disagree, how often it happens, the Python version and worker count.
+    validations: { required: true }
+  - type: dropdown
+    id: cause
+    attributes:
+      label: Suspected cause (see docs/flaky-test-policy.md)
+      options: [Shared state, Clock or timing, Application is unstable, Environment, Unknown]
+    validations: { required: true }

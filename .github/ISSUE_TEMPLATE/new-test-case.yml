@@ -1,0 +1,20 @@
+name: Proposed test case or defect
+description: Something the suite should check, or an application defect to document
+labels: [test-case]
+body:
+  - type: textarea
+    id: behaviour
+    attributes:
+      label: Behaviour to check
+      description: What the API should do, with the request and the expected response.
+    validations: { required: true }
+  - type: dropdown
+    id: risk
+    attributes:
+      label: Risk if this breaks
+      options: [low, medium, high]
+    validations: { required: true }
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters

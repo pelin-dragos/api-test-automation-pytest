@@ -1,9 +1,40 @@
 # toolshop-api-tests
 
-API test automation for the [Toolshop](https://github.com/testsmith-io/practice-software-testing)
-practice application, built with Python, pytest and httpx.
+[![CI](https://github.com/pelin-dragos/api-test-automation-pytest/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/pelin-dragos/api-test-automation-pytest/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-> Work in progress (stage 6 of 7). The full README, test strategy and reports come in later stages.
+API test automation for [Toolshop 2.0](https://github.com/testsmith-io/practice-software-testing), an open-source practice web shop, built with Python, pytest and httpx. It is written as a team would write it: independent tests, typed framework, tests for the framework itself, a quality gate in CI and a published report.
+
+**In numbers:** 255 test cases (439 test items) in 5 areas, 36 documented application defects, 130 framework unit tests at 100% coverage, a full run in about 100 s on 4 workers (361 s serial), 0 unstable tests across 6 runs.
+
+## What it tests
+
+| Area | Examples |
+|---|---|
+| Catalogue | search, filtering, sorting, paging, product detail |
+| Shop | cart, payments, invoice creation and its pricing rules (rental, location and eco discounts) |
+| Accounts | registration, profile, sessions and token lifetime, password change and reset |
+| Contact | contact form, replies, e-mails sent by the application |
+| Security | access control matrix (anonymous, other customer, owner, administrator), catalogue write permissions, error disclosure |
+
+Every test has an ID, a risk level and, when it documents a bug, a defect ID: see [docs/test-cases.md](docs/test-cases.md). The reasoning behind it all is in [docs/test-strategy.md](docs/test-strategy.md).
+
+## What it does not test, and why
+
+PDF generation and stock decrement (background workers this stack does not start), the database reset endpoint (it would break every other test), the web UI, load and active security scanning (separate projects). The full list with reasons is in section 6 of the [test strategy](docs/test-strategy.md).
+
+## Findings
+
+The suite documents **36 defects** of Toolshop 2.0 ([docs/defects.md](docs/defects.md)): for example any logged-in customer can change the status of another customer's invoice (DEF-011), anyone can create products without logging in (DEF-017), stock is never checked (DEF-026). Each defect is a strict `xfail` test, so CI stays green while it exists and turns red when the application is fixed ([ADR 0005](docs/adr/0005-known-defects-are-strict-xfail-tests.md)).
+
+## How to read a report
+
+After every run on `main` the Allure report is published (see [docs/ci-cd.md](docs/ci-cd.md)); every run also keeps its raw results as a workflow artifact. In the report:
+
+- **Suites / Behaviors:** tests by area and by severity (the severity is the test's risk level).
+- **A test's steps:** every HTTP exchange is a step, with the request and response attached (tokens and passwords are masked).
+- **Expected failures:** tests that document a known defect (labelled with their `DEF-nnn` ID) are expected to fail. Any other failure is a regression or a new finding.
+- **Trend:** history across runs shows pass rate and duration over time.
 
 ## Quick start
 
@@ -90,10 +121,22 @@ Measured on 2026-12-02 (details and method in [docs/metrics.md](docs/metrics.md)
 | Run time, 4 workers (default) | 94 to 104 s (about 3.5x faster) |
 | Unstable tests across 6 runs | 0 of 439 (0.00%) |
 | Quarantined tests | 0 (cap: 3) |
-| Framework unit tests | 122 tests, 100% line and branch coverage, about 2 s |
+| Framework unit tests | 130 tests, 100% line and branch coverage, about 2 s |
 | Share of test time by area | shop 39%, security 21%, accounts 19%, catalogue 11%, contact 9% |
 
 Reproduce: `uv run python scripts/run_api_tests.py --workers 4 --report-dir reports/run-1 --allure`, then `uv run python scripts/metrics.py reports/run-1`. How unstable tests are handled: [docs/flaky-test-policy.md](docs/flaky-test-policy.md).
 
-The application under test is cloned at a pinned tag into `.toolshop/` (ignored by Git) and is
-never copied into this repository.
+## Documentation
+
+| Document | What it answers |
+|---|---|
+| [docs/test-strategy.md](docs/test-strategy.md) | Risks, levels, data, scope and exit criteria |
+| [docs/adr/](docs/adr/README.md) | Why `httpx`, Pydantic, `uv`, a pinned application, strict `xfail`, no retries |
+| [docs/ci-cd.md](docs/ci-cd.md) | Pipeline, quality gate and supply-chain choices |
+| [docs/flaky-test-policy.md](docs/flaky-test-policy.md) | How unstable tests are prevented, found and quarantined |
+| [docs/metrics.md](docs/metrics.md) | Measured speed and stability |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | How to add a test and open a pull request |
+
+## License
+
+[MIT](LICENSE). Toolshop is a separate project (MIT up to tag 2.0) and is not part of this repository.
