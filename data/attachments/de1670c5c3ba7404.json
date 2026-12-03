@@ -1,0 +1,39 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Thu, 03 Dec 2026 16:32:14 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "id": "01m8ybzna1ybt1vjmp1m5yq4pw",
+    "additional_discount_percentage": null,
+    "lat": null,
+    "lng": null,
+    "cart_items": [
+      {
+        "id": "01m8ybznbwp9gz84yk45d6784z",
+        "quantity": 2,
+        "discount_percentage": null,
+        "cart_id": "01m8ybzna1ybt1vjmp1m5yq4pw",
+        "product_id": "01M8YBYMY039DSS8WNW7HZQ4CJ",
+        "product": {
+          "id": "01M8YBYMY039DSS8WNW7HZQ4CJ",
+          "name": "Excavator",
+          "description": "Aliquam tempus consequat ligula rutrum consequat. Pellentesque quis felis bibendum nunc facilisis vehicula et sed nunc. Pellentesque condimentum at ex id auctor. Suspendisse potenti. Etiam ac finibus lectus. Vestibulum vestibulum nunc dapibus odio tempus iaculis et molestie ex. Etiam scelerisque ipsum justo, sit amet tempor nibh auctor at. Praesent gravida pulvinar urna id congue.",
+          "price": 136.5,
+          "is_location_offer": true,
+          "is_rental": true,
+          "co2_rating": "E",
+          "in_stock": false,
+          "is_eco_friendly": false
+        }
+      }
+    ]
+  }
+}

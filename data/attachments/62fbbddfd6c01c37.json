@@ -1,0 +1,18 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "no-cache, private",
+    "date": "Thu, 03 Dec 2026 16:31:56 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "message": "The new password field must contain at least one uppercase and one lowercase letter.",
+    "errors": {
+      "new_password": "***"
+    }
+  }
+}

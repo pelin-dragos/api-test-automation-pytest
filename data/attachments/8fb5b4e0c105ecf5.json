@@ -1,0 +1,48 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Thu, 03 Dec 2026 16:32:02 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 3,
+    "data": [
+      {
+        "id": "01M8YBYMXT0F3ZWN3QM57VY70Z",
+        "name": "Random Orbit Sander",
+        "description": "Sed nec luctus sem. Nunc et nibh massa. Curabitur laoreet, ligula ut aliquam blandit, turpis nibh scelerisque tortor, sit amet scelerisque ligula odio at neque. Nulla facilisi. Etiam ac dui sit amet est dapibus lacinia in quis odio. Cras pharetra tempor tincidunt. Donec dignissim dignissim urna a euismod. Integer non eros non turpis pharetra laoreet sed non mi.",
+        "price": 100.79,
+        "is_location_offer": false,
+        "is_rental": false,
+        "co2_rating": "E",
+        "in_stock": true,
+        "is_eco_friendly": false,
+        "product_image": {
+          "id": "01M8YBYMW4W9HWBV1HBYB3ZDXM",
+          "by_name": "Adi Goldstein",
+          "by_url": "https://unsplash.com/@adigold1",
+          "source_name": "Unsplash",
+          "source_url": "https://unsplash.com/photos/aO4c6o4H2MI",
+          "file_name": "sander03.avif",
+          "title": "Random orbit sander"
+        },
+        "category": {
+          "id": "01M8YBYMW10KDA9TVEA455CCWQ",
+          "name": "Sander",
+          "slug": "sander"
+        },
+        "brand": {
+          "id": "01M8YBYMMKXNJ64SKW84G1TZ0P",
+          "name": "ForgeFlex Tools"
+        }
+      },
+      {
+        "id": "01M8YBYMX6KQCGCZE2RSCA48FH",
+        "name": "Protective Gloves",
+        "description": "Vivamus vitae nisl vel felis condimentum condimentum. Morbi molestie placerat fermentum. Morbi id dictum ex. Vestibulum ut ex convallis, imperdiet enim bibendum, dictum nulla. Phasellus por... [12470 more chars]

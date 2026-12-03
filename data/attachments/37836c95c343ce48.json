@@ -1,0 +1,48 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Thu, 03 Dec 2026 16:32:04 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 1,
+    "data": [
+      {
+        "id": "01M8YBYMXQG85TAZVP4K3YQ5RR",
+        "name": "Sheet Sander",
+        "description": "Suspendisse vel pellentesque tellus, ut lobortis risus. Praesent sit amet feugiat felis, vel vehicula sapien. Quisque aliquet purus ut mi sagittis hendrerit. Vivamus pharetra massa non massa varius hendrerit. In dictum lectus ac volutpat congue. Donec sed lorem nec justo ullamcorper egestas nec id nibh. Mauris condimentum odio ut dui congue, sit amet blandit felis varius. Vestibulum iaculis varius lorem non venenatis.",
+        "price": 58.48,
+        "is_location_offer": false,
+        "is_rental": false,
+        "co2_rating": "E",
+        "in_stock": true,
+        "is_eco_friendly": false,
+        "product_image": {
+          "id": "01M8YBYMW4W9HWBV1HBYB3ZDXH",
+          "by_name": "subvertivo _lab",
+          "by_url": "https://unsplash.com/@subvertivo_lab",
+          "source_name": "Unsplash",
+          "source_url": "https://unsplash.com/photos/G6yracEEm8A",
+          "file_name": "sander01.avif",
+          "title": "Sheet sander"
+        },
+        "category": {
+          "id": "01M8YBYMW10KDA9TVEA455CCWQ",
+          "name": "Sander",
+          "slug": "sander"
+        },
+        "brand": {
+          "id": "01M8YBYMMKXNJ64SKW84G1TZ0P",
+          "name": "ForgeFlex Tools"
+        }
+      },
+      {
+        "id": "01M8YBYMXPQXBCGG478PXR5YZV",
+        "name": "Leather toolbelt",
+        "description": "Aliquam molestie congue efficitur. Nunc molestie malesuada eleifend. Vestibulum non accumsan magna, at lacinia nunc. In laoreet vitae nisi ... [10628 more chars]
