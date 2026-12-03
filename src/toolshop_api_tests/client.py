@@ -20,6 +20,9 @@ from toolshop_api_tests.reporting import request_content
 
 logger = logging.getLogger("toolshop.http")
 
+# A module-level list instead of a constructor argument: the report plugin (tests/api/conftest.py)
+# registers itself once per session, and every client created anywhere (fixtures, factories)
+# reports to it without having to be wired up.
 #: Called with every completed exchange, after it is logged. Test code uses it to feed reports.
 EXCHANGE_LISTENERS: list[Callable[[httpx.Response], None]] = []
 
@@ -66,7 +69,12 @@ def expect_status(response: httpx.Response, expected: int) -> httpx.Response:
 
 
 class ApiClient:
-    """HTTP client bound to one base URL, optionally authenticated."""
+    """HTTP client bound to one base URL, optionally authenticated.
+
+    Why it returns the raw `httpx.Response` instead of raising on 4xx/5xx: half of the suite
+    checks error behaviour (401, 403, 404, 422), so the status code is the thing under test.
+    Helpers that prepare data use `expect_status` to fail loudly when a precondition breaks.
+    """
 
     def __init__(
         self,
@@ -78,8 +86,11 @@ class ApiClient:
         self._http = httpx.Client(
             base_url=base_url,
             timeout=httpx.Timeout(timeout_seconds),
+            # Without this header Laravel answers some errors with a redirect or an HTML page
+            # (see DEF-004), which would hide the real status code from the tests.
             headers={"Accept": "application/json"},
             auth=auth,
+            # The hook runs on every response, so logging and reports cannot be forgotten.
             event_hooks={"response": [log_exchange]},
         )
 
@@ -122,6 +133,8 @@ class ApiClient:
 
     def close(self) -> None:
         self._http.close()
+
+    # `with ApiClient(...) as api:` closes the connection pool even when the test body raises.
 
     def __enter__(self) -> Self:
         return self

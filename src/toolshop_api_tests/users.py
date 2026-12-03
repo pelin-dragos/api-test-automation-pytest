@@ -20,6 +20,12 @@ from toolshop_api_tests.models import (
 
 
 def register_user(client: ApiClient, registration: UserRegistration) -> RegisteredUser:
+    """Setup helper: register a user and insist on 201. Use `UserApi.register` to test registration.
+
+    Two styles live in this module on purpose. The functions prepare data and raise when the
+    precondition fails (a broken setup is not a test result). The `UserApi` methods return the
+    raw response, because the tests of that endpoint assert on every status code.
+    """
     response = expect_status(
         client.post(
             "/users/register", json=registration.model_dump(mode="json", exclude_none=True)

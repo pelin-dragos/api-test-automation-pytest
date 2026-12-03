@@ -11,10 +11,16 @@ class Settings(BaseSettings):
 
     model_config = SettingsConfigDict(env_file=".env", env_prefix="TOOLSHOP_", extra="ignore")
 
+    # Defaults point at the Docker stack started by `scripts/toolshop.py up`.
     base_url: str = "http://localhost:8091"
+    # Every request has a deadline: a hung server must fail a test, not freeze the whole run.
     request_timeout_seconds: float = 10.0
+    # The test mail server; registration, password reset and contact flows send e-mail.
     mailcatcher_url: str = "http://localhost:1080"
+    # No default on purpose: a missing administrator login must stop the run with a clear
+    # message instead of failing later with a confusing 401.
     admin_email: str
+    # `SecretStr` prints as "**********", so the password cannot leak into a log or a traceback.
     admin_password: SecretStr
 
 

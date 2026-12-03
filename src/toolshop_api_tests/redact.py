@@ -7,6 +7,9 @@ from collections.abc import Mapping
 
 MASK = "***"
 
+# Masking is by key name, at any depth, and case-insensitive (headers are case-insensitive too).
+# This list is the single place that decides what never reaches a log, a report or an error
+# message. When the API gains a new secret field, add its name here.
 _SENSITIVE_KEYS = frozenset(
     {
         "access_token",
@@ -39,6 +42,7 @@ def redact_json(value: object) -> object:
     return value
 
 
+# Long bodies (a catalogue page, an HTML error page) would make logs and reports unreadable.
 _MAX_BODY_CHARS = 2000
 
 

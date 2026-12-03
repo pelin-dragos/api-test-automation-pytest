@@ -130,12 +130,17 @@ def describe_test_in_report(request: pytest.FixtureRequest) -> None:
 
 @pytest.fixture(scope="session")
 def settings() -> Settings:
+    """Read once per run. A missing admin login stops the run here with a clear message."""
     return load_settings()
 
 
 @pytest.fixture(scope="session")
 def client(settings: Settings) -> Iterator[ApiClient]:
-    """Anonymous client."""
+    """Anonymous client, shared by the whole run.
+
+    Session scope is safe because the client keeps no per-test state, and it saves opening a new
+    connection pool for each of the hundreds of tests.
+    """
     with ApiClient(settings.base_url, timeout_seconds=settings.request_timeout_seconds) as api:
         yield api
 
@@ -153,7 +158,10 @@ def all_products(catalogue: CatalogueApi) -> list[Product]:
 
 @pytest.fixture(scope="session")
 def admin_client(settings: Settings) -> Iterator[ApiClient]:
-    """Client logged in as the administrator; used for cleanup and admin-only checks."""
+    """Client logged in as the administrator; used for cleanup and admin-only checks.
+
+    One login serves the whole run: `TokenAuth` renews the 5-minute token on its own.
+    """
     auth = TokenAuth(settings.admin_email, settings.admin_password.get_secret_value())
     with ApiClient(
         settings.base_url, timeout_seconds=settings.request_timeout_seconds, auth=auth
@@ -168,12 +176,14 @@ def registered_user(client: ApiClient, admin_client: ApiClient) -> Iterator[Regi
     try:
         yield created
     finally:
+        # `finally` matters: a failing test must not leave users behind, or the database
+        # fills with leftovers and later runs start from a different state.
         delete_user(admin_client, created.user.id)
 
 
 @pytest.fixture
 def user_client(settings: Settings, registered_user: RegisteredUser) -> Iterator[ApiClient]:
-    """Client logged in as `registered_user`."""
+    """Client logged in as `registered_user`. Depends on it, so it gets its own fresh user."""
     credentials = registered_user.credentials
     auth = TokenAuth(credentials.email, credentials.password)
     with ApiClient(
