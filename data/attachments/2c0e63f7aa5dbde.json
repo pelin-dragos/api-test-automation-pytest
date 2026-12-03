@@ -1,0 +1,22 @@
+{
+  "headers": {
+    "host": "localhost:8091",
+    "accept-encoding": "gzip, deflate",
+    "connection": "keep-alive",
+    "user-agent": "python-httpx/0.29.0",
+    "accept": "application/json",
+    "content-length": "290",
+    "content-type": "application/json",
+    "authorization": "***"
+  },
+  "body": {
+    "billing_street": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "billing_city": "Amsterdam",
+    "billing_state": "NH",
+    "billing_country": "NL",
+    "billing_postal_code": "1011AB",
+    "payment_method": "cash-on-delivery",
+    "payment_details": {},
+    "cart_id": "01m8yb1kqx112gx9s10resr1c4"
+  }
+}

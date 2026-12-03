@@ -1,0 +1,48 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Thu, 03 Dec 2026 16:15:31 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 3,
+    "data": [
+      {
+        "id": "01M8YB0JZ1S4WKX5CKZY867M57",
+        "name": "Claw Hammer",
+        "description": "Cras pulvinar nisl a quam fringilla tempus. Sed lectus urna, mattis quis arcu eget, aliquam laoreet mauris. Praesent accumsan facilisis eros, ac mattis nulla interdum nec. Phasellus ultrices eu metus in lobortis. Donec ac efficitur orci. Phasellus nulla neque, congue nec tincidunt id, ultrices vel sapien. Curabitur gravida ex leo, laoreet mollis arcu blandit vel.",
+        "price": 11.48,
+        "is_location_offer": true,
+        "is_rental": false,
+        "co2_rating": "D",
+        "in_stock": true,
+        "is_eco_friendly": false,
+        "product_image": {
+          "id": "01M8YB0JYQPMD5K5WC8S1E4YPE",
+          "by_name": "Andrew George",
+          "by_url": "https://unsplash.com/@andrewjoegeorge",
+          "source_name": "Unsplash",
+          "source_url": "https://unsplash.com/photos/YU2mCvXR0wA",
+          "file_name": "hammer03.avif",
+          "title": "Claw Hammer"
+        },
+        "category": {
+          "id": "01M8YB0JYNT5K05HEFPYMB94RG",
+          "name": "Hammer",
+          "slug": "hammer"
+        },
+        "brand": {
+          "id": "01M8YB0JR6ASSTH15CX02G7RSG",
+          "name": "MightyCraft Hardware"
+        }
+      },
+      {
+        "id": "01M8YB0JZ072QBWXCFDK20AY95",
+        "name": "Hammer",
+        "description": "Mauris mollis odio est, ac vehicula dui lobortis vel. Cras facilisis, mauris ut vehicula dignissim, ex nunc sollicitudin velit, a fermentum mi odio ut massa. Lorem ipsum dolor sit amet, consectetur adipis... [12424 more chars]

@@ -1,0 +1,48 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Thu, 03 Dec 2026 16:15:28 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 1,
+    "data": [
+      {
+        "id": "01M8YB0JZEYM9DWM2037RAJZN0",
+        "name": "Safety Goggles",
+        "description": "Sed urna lectus, commodo ut dolor finibus, condimentum posuere purus. Phasellus faucibus, ex in congue mattis, purus ipsum tristique sem, vitae elementum arcu metus nec lacus. Fusce convallis tellus ornare metus hendrerit pellentesque. In porta leo in iaculis eleifend. Duis in diam ut ante finibus condimentum non eget massa. Suspendisse potenti. Donec justo ligula, scelerisque ac facilisis eu, sollicitudin eu lectus. Mauris hendrerit fermentum sapien.",
+        "price": 24.26,
+        "is_location_offer": false,
+        "is_rental": false,
+        "co2_rating": "B",
+        "in_stock": true,
+        "is_eco_friendly": true,
+        "product_image": {
+          "id": "01M8YB0JYQPMD5K5WC8S1E4YQB",
+          "by_name": "wilson montoya",
+          "by_url": "https://unsplash.com/@dogblack22",
+          "source_name": "Unsplash",
+          "source_url": "https://unsplash.com/photos/black-framed-sunglasses-with-yellow-lens-Cf_d_nDtOcM",
+          "file_name": "goggles01.avif",
+          "title": "Safety Goggles"
+        },
+        "category": {
+          "id": "01M8YB0JYNT5K05HEFPYMB94RY",
+          "name": "Safety Gear",
+          "slug": "safety-gear"
+        },
+        "brand": {
+          "id": "01M8YB0JR6ASSTH15CX02G7RSF",
+          "name": "ForgeFlex Tools"
+        }
+      },
+      {
+        "id": "01M8YB0JZFFCMDRAZDH7RVBY8H",
+        "name": "Safety Helmet Face Shield",
+        "description": "Quisque nisi lectus, laoreet in enim maximus, ... [7167 more chars]

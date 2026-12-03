@@ -1,0 +1,39 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Thu, 03 Dec 2026 16:15:37 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "id": "01m8yb17afq7qbz9qyjwz9dyz0",
+    "additional_discount_percentage": null,
+    "lat": null,
+    "lng": null,
+    "cart_items": [
+      {
+        "id": "01m8yb17awyfhkfjmk9f4r6j38",
+        "quantity": 1,
+        "discount_percentage": null,
+        "cart_id": "01m8yb17afq7qbz9qyjwz9dyz0",
+        "product_id": "01M8YB0JZ2QM077V9V7YCZWEHY",
+        "product": {
+          "id": "01M8YB0JZ2QM077V9V7YCZWEHY",
+          "name": "Thor Hammer",
+          "description": "Donec malesuada tempus purus. Integer sit amet arcu magna. Sed vel laoreet ligula, non sollicitudin ex. Mauris euismod ac dolor venenatis lobortis. Aliquam iaculis at diam nec accumsan. Ut sodales sed elit et imperdiet. Maecenas vitae molestie mauris. Integer quis placerat libero, in finibus diam. Interdum et malesuada fames ac ante ipsum primis in faucibus.",
+          "price": 11.14,
+          "is_location_offer": false,
+          "is_rental": false,
+          "co2_rating": "D",
+          "in_stock": true,
+          "is_eco_friendly": false
+        }
+      }
+    ]
+  }
+}

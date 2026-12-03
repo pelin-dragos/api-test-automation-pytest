@@ -1,0 +1,48 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Thu, 03 Dec 2026 16:15:31 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 6,
+    "data": [
+      {
+        "id": "01M8YB0JZM5EH1XD4QV4HJGMWG",
+        "name": "Nuts and bolts",
+        "description": "Phasellus ex dolor, commodo sed lacus vitae, scelerisque dapibus neque. Sed nec arcu sit amet tortor pretium tempor sit amet nec mauris. Ut ultrices magna vitae tortor pharetra pellentesque. Cras auctor vulputate ex, sit amet faucibus ligula volutpat ac. Fusce ultrices malesuada iaculis. Vivamus sit amet orci nibh. Nunc id imperdiet est. Nulla feugiat semper aliquet. Aliquam cursus ex sem, sit amet porttitor enim elementum eu.",
+        "price": 5.55,
+        "is_location_offer": false,
+        "is_rental": false,
+        "co2_rating": "C",
+        "in_stock": true,
+        "is_eco_friendly": false,
+        "product_image": {
+          "id": "01M8YB0JYQPMD5K5WC8S1E4YQH",
+          "by_name": "Edge2Edge Media",
+          "by_url": "https://unsplash.com/@edge2edgemedia",
+          "source_name": "Unsplash",
+          "source_url": "https://unsplash.com/photos/silver-and-black-metal-tools-qHhJkxare7A",
+          "file_name": "fasteners02.avif",
+          "title": "Nuts and bolts"
+        },
+        "category": {
+          "id": "01M8YB0JYNT5K05HEFPYMB94RZ",
+          "name": "Fasteners",
+          "slug": "fasteners"
+        },
+        "brand": {
+          "id": "01M8YB0JR6ASSTH15CX02G7RSF",
+          "name": "ForgeFlex Tools"
+        }
+      },
+      {
+        "id": "01M8YB0JZ80PJTXK6PAMW91817",
+        "name": "Phillips Screwdriver",
+        "description": "Sed posuere libero diam, vel mollis nulla malesuada vel. In hac habitasse platea dict... [5903 more chars]
