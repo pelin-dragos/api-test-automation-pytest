@@ -1,0 +1,67 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Thu, 03 Dec 2026 16:09:55 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": [
+    {
+      "id": "01M8YAPBB40XC9JWBPJKZECC3Y",
+      "name": "Hand Tools",
+      "slug": "hand-tools",
+      "parent_id": null,
+      "sub_categories": [
+        {
+          "id": "01M8YAPBB7N9Y9F17NRWQQFH1K",
+          "name": "Hammer",
+          "slug": "hammer",
+          "parent_id": "01M8YAPBB40XC9JWBPJKZECC3Y",
+          "sub_categories": []
+        },
+        {
+          "id": "01M8YAPBB7N9Y9F17NRWQQFH1M",
+          "name": "Hand Saw",
+          "slug": "hand-saw",
+          "parent_id": "01M8YAPBB40XC9JWBPJKZECC3Y",
+          "sub_categories": []
+        },
+        {
+          "id": "01M8YAPBB7N9Y9F17NRWQQFH1N",
+          "name": "Wrench",
+          "slug": "wrench",
+          "parent_id": "01M8YAPBB40XC9JWBPJKZECC3Y",
+          "sub_categories": []
+        },
+        {
+          "id": "01M8YAPBB7N9Y9F17NRWQQFH1P",
+          "name": "Screwdriver",
+          "slug": "screwdriver",
+          "parent_id": "01M8YAPBB40XC9JWBPJKZECC3Y",
+          "sub_categories": []
+        },
+        {
+          "id": "01M8YAPBB7N9Y9F17NRWQQFH1Q",
+          "name": "Pliers",
+          "slug": "pliers",
+          "parent_id": "01M8YAPBB40XC9JWBPJKZECC3Y",
+          "sub_categories": []
+        },
+        {
+          "id": "01M8YAPBB7N9Y9F17NRWQQFH1R",
+          "name": "Chisels",
+          "slug": "chisels",
+          "parent_id": "01M8YAPBB40XC9JWBPJKZECC3Y",
+          "sub_categories": []
+        },
+        {
+          "id": "01M8YAPBB7N9Y9F17NRWQQFH1S",
+          "name": "Measures",
+          "slug": "measures",
+          "parent_id": "01M8YAPBB40XC9JWBPJKZECC3Y",
+          "sub_categories": [... [2270 more chars]

@@ -1,0 +1,47 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Thu, 03 Dec 2026 16:09:57 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 1,
+    "data": [
+      {
+        "id": "01M8YAPBC3BPG2S4JXTXD2Q6PT",
+        "name": "Chisels Set",
+        "description": "Praesent ornare, purus vitae volutpat consectetur, nulla arcu volutpat magna, ac ultrices purus risus ac purus. Aliquam quis massa erat. Etiam vulputate malesuada nunc, eu tempor felis pellentesque et. Aenean sodales neque non justo finibus sodales. Aenean varius imperdiet laoreet. Quisque feugiat interdum lobortis. Morbi dictum nisi tincidunt purus sollicitudin, a pellentesque erat interdum. Aliquam dignissim vel nisi non semper. Sed sagittis dignissim nulla sed porta. Pellentesque suscipit, erat vitae congue faucibus, dolor erat semper felis, sed maximus velit arcu et odio.",
+        "price": 12.96,
+        "is_location_offer": false,
+        "is_rental": false,
+        "co2_rating": "D",
+        "in_stock": true,
+        "is_eco_friendly": false,
+        "product_image": {
+          "id": "01M8YAPBBA6BA095M7GJDQEY26",
+          "by_name": "Collab Media",
+          "by_url": "https://unsplash.com/@collab_media",
+          "source_name": "Unsplash",
+          "source_url": "https://unsplash.com/photos/a-couple-of-tools-that-are-on-a-table-JQZyN8WJPh0",
+          "file_name": "chisels01.avif",
+          "title": "Chisel"
+        },
+        "category": {
+          "id": "01M8YAPBB7N9Y9F17NRWQQFH1R",
+          "name": "Chisels",
+          "slug": "chisels"
+        },
+        "brand": {
+          "id": "01M8YAPB3VZ9D7SEEXV8XFBX44",
+          "name": "MightyCraft Hardware"
+        }
+      },
+      {
+        "id": "01M8YAPBC4C697N0S7GF5KE33K",
+    ... [3195 more chars]

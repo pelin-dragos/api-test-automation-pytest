@@ -1,0 +1,38 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Thu, 03 Dec 2026 16:10:01 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 5,
+    "data": [
+      {
+        "id": "01M8YAPBBWGC4262ERZJRR3SHV",
+        "name": "Wood Saw",
+        "description": "Quisque quis fermentum ligula. Aenean vulputate orci in ipsum varius, quis lacinia mauris eleifend. Quisque in turpis dapibus, consectetur nulla quis, semper felis. Nunc venenatis malesuada neque, ac rhoncus risus imperdiet eu. Proin eu eros at nibh blandit suscipit. Vestibulum condimentum nibh sit amet arcu congue, eu bibendum lorem venenatis. Nam molestie est at sem mollis porttitor. Aliquam eget purus sed lectus hendrerit finibus ac ac nunc. Nulla mi metus, euismod nec pharetra quis, porta vel nisl. Mauris euismod purus volutpat odio rhoncus, id elementum turpis rutrum. Integer semper, nunc vel pharetra mollis, magna magna euismod sem, ut scelerisque purus turpis eget lorem. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque pharetra lectus eget lorem fermentum, ac pulvinar nulla vulputate.",
+        "price": 12.18,
+        "is_location_offer": false,
+        "is_rental": false,
+        "co2_rating": "B",
+        "in_stock": true,
+        "is_eco_friendly": true,
+        "product_image": {
+          "id": "01M8YAPBBA6BA095M7GJDQEY1N",
+          "by_name": "Jonathan Cooper",
+          "by_url": "https://unsplash.com/@theshuttervision",
+          "source_name": "Unsplash",
+          "source_url": "https://unsplash.com/photos/fTpzd-PjyDQ",
+          "file_name": "saw01.avif",
+          "title": "Wood Saw"
+        },
+        "category": {
+          "id": "01M8YAPBB7N9Y9F17NRWQQFH1M",
+          "name": "Hand Saw",
+          "slug... [12257 more chars]

@@ -1,0 +1,46 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Thu, 03 Dec 2026 16:10:02 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 4,
+    "data": [
+      {
+        "id": "01M8YAPBBKW5TWREW9HGPAE1G3",
+        "name": "Long Nose Pliers",
+        "description": "Phasellus consequat fermentum quam id sodales. Curabitur nec dui orci. Fusce id turpis laoreet, lobortis ex non, finibus libero. Vivamus id enim eu nibh placerat maximus. Aenean semper dui a laoreet venenatis. Vestibulum at ligula quam. Donec interdum tristique neque lacinia laoreet. Sed auctor fermentum congue. Integer aliquet vulputate feugiat. Quisque malesuada diam iaculis ornare maximus. Mauris quam massa, sodales at mattis non, consectetur eget magna. Aliquam eget congue metus, sed congue leo. Nam sit amet est id ligula volutpat pharetra non id nisl. Vestibulum ac enim vitae nisi tempus cursus. Aliquam erat volutpat.",
+        "price": 14.24,
+        "is_location_offer": false,
+        "is_rental": false,
+        "co2_rating": "D",
+        "in_stock": false,
+        "is_eco_friendly": false,
+        "product_image": {
+          "id": "01M8YAPBBA6BA095M7GJDQEY1C",
+          "by_name": "Brett Jordan",
+          "by_url": "https://unsplash.com/@brett_jordan",
+          "source_name": "Unsplash",
+          "source_url": "https://unsplash.com/photos/GamuDTVm02g",
+          "file_name": "pliers04.avif",
+          "title": "Long nose pliers"
+        },
+        "category": {
+          "id": "01M8YAPBB7N9Y9F17NRWQQFH1Q",
+          "name": "Pliers",
+          "slug": "pliers"
+        },
+        "brand": {
+          "id": "01M8YAPB3VZ9D7SEEXV8XFBX44",
+          "name": "MightyCraft Hardware"
+        }
+      },
+      {
+        "id": "01M8YAPBCW... [11763 more chars]

@@ -1,0 +1,17 @@
+{
+  "headers": {
+    "host": "localhost:8091",
+    "accept-encoding": "gzip, deflate",
+    "connection": "keep-alive",
+    "user-agent": "python-httpx/0.29.0",
+    "accept": "application/json",
+    "content-length": "117",
+    "content-type": "application/json"
+  },
+  "body": {
+    "subject": "Markup",
+    "message": "<script>alert(1)</script>",
+    "name": "Visitor",
+    "email": "visitor.94a63b2b38@example.test"
+  }
+}
