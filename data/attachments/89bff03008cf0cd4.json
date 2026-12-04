@@ -1,0 +1,20 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Fri, 04 Dec 2026 13:47:16 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "id": "01m90mya00av2b0a9r6s0rm1ra",
+    "additional_discount_percentage": null,
+    "lat": null,
+    "lng": null,
+    "cart_items": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Fri, 04 Dec 2026 13:46:56 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": [
+    {
+      "id": "01M90MX7XSA8ZSP9NQK1EKNFZK",
+      "name": "Hand Tools",
+      "slug": "hand-tools",
+      "parent_id": null,
+      "sub_categories": [
+        {
+          "id": "01M90MX7XWQ7C5F5MENGYZTAKR",
+          "name": "Hammer",
+          "slug": "hammer",
+          "parent_id": "01M90MX7XSA8ZSP9NQK1EKNFZK",
+          "sub_categories": []
+        },
+        {
+          "id": "01M90MX7XWQ7C5F5MENGYZTAKS",
+          "name": "Hand Saw",
+          "slug": "hand-saw",
+          "parent_id": "01M90MX7XSA8ZSP9NQK1EKNFZK",
+          "sub_categories": []
+        },
+        {
+          "id": "01M90MX7XWQ7C5F5MENGYZTAKT",
+          "name": "Wrench",
+          "slug": "wrench",
+          "parent_id": "01M90MX7XSA8ZSP9NQK1EKNFZK",
+          "sub_categories": []
+        },
+        {
+          "id": "01M90MX7XWQ7C5F5MENGYZTAKV",
+          "name": "Screwdriver",
+          "slug": "screwdriver",
+          "parent_id": "01M90MX7XSA8ZSP9NQK1EKNFZK",
+          "sub_categories": []
+        },
+        {
+          "id": "01M90MX7XWQ7C5F5MENGYZTAKW",
+          "name": "Pliers",
+          "slug": "pliers",
+          "parent_id": "01M90MX7XSA8ZSP9NQK1EKNFZK",
+          "sub_categories": []
+        },
+        {
+          "id": "01M90MX7XWQ7C5F5MENGYZTAKX",
+          "name": "Chisels",
+          "slug": "chisels",
+          "parent_id": "01M90MX7XSA8ZSP9NQK1EKNFZK",
+          "sub_categories": []
+        },
+        {
+          "id": "01M90MX7XWQ7C5F5MENGYZTAKY",
+          "name": "Measures",
+          "slug": "measures",
+          "parent_id": "01M90MX7XSA8ZSP9NQK1EKNFZK",
+          "sub_categories": [... [2270 more chars]

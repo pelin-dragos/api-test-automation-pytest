@@ -1,0 +1,21 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Fri, 04 Dec 2026 13:47:09 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "subject": "Hello there",
+    "message": "Message from a customer",
+    "user_id": "01m90my30cb0wapgjrdg9rke1m",
+    "status": "NEW",
+    "id": "01m90my37wn35290p2bkwxywm9",
+    "created_at": "2026-12-04 13:47:09"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Fri, 04 Dec 2026 13:46:58 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 1,
+    "data": [
+      {
+        "id": "01M90MX7ZPMRS9BJE206EFRYGY",
+        "name": "Workbench with Drawers",
+        "description": "Nulla vitae lacus risus. Phasellus accumsan mi nec consectetur euismod. Donec a finibus quam. Proin id tempus tellus. Etiam vel lectus vel nunc convallis commodo. In massa ante, hendrerit eu ultricies ac, sagittis quis urna. Aliquam porttitor varius mattis. Etiam ac auctor risus, vitae pellentesque enim. Donec convallis est vel tellus dictum rhoncus. Vestibulum suscipit mollis diam, vehicula facilisis libero egestas sed. Mauris at urna aliquet, iaculis dui et, aliquam nunc.",
+        "price": 178.2,
+        "is_location_offer": false,
+        "is_rental": false,
+        "co2_rating": "B",
+        "in_stock": true,
+        "is_eco_friendly": true,
+        "product_image": {
+          "id": "01M90MX7XZ1H4EZSWC5HZN3TKD",
+          "by_name": "Matteo Minoglio",
+          "by_url": "https://unsplash.com/@ilmino",
+          "source_name": "Unsplash",
+          "source_url": "https://unsplash.com/photos/opened-brown-wooden-drawers-m8-NX7WxbpM",
+          "file_name": "workbench02.avif",
+          "title": "Workbench with Drawers"
+        },
+        "category": {
+          "id": "01M90MX7XWQ7C5F5MENGYZTAM5",
+          "name": "Workbench",
+          "slug": "workbench"
+        },
+        "brand": {
+          "id": "01M90MX7PEBWD34TT9JJDFF13D",
+          "name": "ForgeFlex Tools"
+        }
+      },
+      {
+        "id": "01M90MX7ZR33S57QY7MHRNF4JX",
+        "name": "Wooden Workbench",
+        "description": "Suspendisse non felis urna. Donec ... [1438 more chars]
