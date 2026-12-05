@@ -1,0 +1,13 @@
+{
+  "headers": {
+    "host": "localhost:8091",
+    "accept-encoding": "gzip, deflate",
+    "connection": "keep-alive",
+    "user-agent": "python-httpx/0.29.0",
+    "accept": "application/json",
+    "content-length": "172",
+    "content-type": "multipart/form-data; boundary=fd3c59ac641fdbf8fa1049962d4ccffa",
+    "authorization": "***"
+  },
+  "body": "<streamed body (for example a file upload) is not recorded>"
+}

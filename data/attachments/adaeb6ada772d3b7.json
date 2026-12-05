@@ -1,0 +1,21 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Sat, 05 Dec 2026 10:50:02 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "subject": "Bad status",
+    "message": "message",
+    "user_id": "01m92x6gcv2tne1qcnzwwys34m",
+    "status": "NEW",
+    "id": "01m92x6gfme1d2sb9en0gdc05j",
+    "created_at": "2026-12-05 10:50:02"
+  }
+}

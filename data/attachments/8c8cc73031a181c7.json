@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "host": "localhost:8091",
+    "accept-encoding": "gzip, deflate",
+    "connection": "keep-alive",
+    "user-agent": "python-httpx/0.29.0",
+    "accept": "application/json",
+    "content-length": "47",
+    "content-type": "application/json",
+    "authorization": "***"
+  },
+  "body": {
+    "name": "QA test brand",
+    "slug": "qa-47bbc8bcec"
+  }
+}

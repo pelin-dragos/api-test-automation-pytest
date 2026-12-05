@@ -1,0 +1,17 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "no-cache, private",
+    "date": "Sat, 05 Dec 2026 10:50:13 GMT",
+    "x-ratelimit-limit": "60",
+    "x-ratelimit-remaining": "59",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "message": "Forbidden"
+  }
+}

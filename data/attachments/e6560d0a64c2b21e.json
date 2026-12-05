@@ -1,0 +1,21 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Sat, 05 Dec 2026 10:49:58 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "subject": "Mine",
+    "message": "my message",
+    "user_id": "01m92x6bkx8g5bkyrrk9jk8bkx",
+    "status": "NEW",
+    "id": "01m92x6c3pcae1aj4rxttpg50c",
+    "created_at": "2026-12-05 10:49:58"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Sat, 05 Dec 2026 10:49:54 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 1,
+    "data": [
+      {
+        "id": "01M92X5QN71CW5E6RJH931A9KD",
+        "name": "Cordless Drill 20V",
+        "description": "Nullam id lorem hendrerit, sodales magna eleifend, maximus lectus. Nulla volutpat dolor id dolor blandit dictum. Duis at accumsan risus. Etiam tempor sem at purus maximus, quis faucibus enim iaculis. Pellentesque viverra est ipsum, sed bibendum enim cursus sed. Donec quis sapien ex. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam vitae arcu nulla. Aliquam porttitor purus est, non dignissim sapien rhoncus in. In lacus nisl, fringilla sit amet consequat eget, consequat vel purus. Phasellus fringilla, sapien dignissim fringilla viverra, ex nulla faucibus augue, id lobortis nulla diam vitae nisl.",
+        "price": 125.23,
+        "is_location_offer": true,
+        "is_rental": false,
+        "co2_rating": "E",
+        "in_stock": true,
+        "is_eco_friendly": false,
+        "product_image": {
+          "id": "01M92X5QKZFPBKYMGWXRJVCB5N",
+          "by_name": "Syed Hussaini",
+          "by_url": "https://unsplash.com/@syhussaini",
+          "source_name": "Unsplash",
+          "source_url": "https://unsplash.com/photos/MXeDE_yCdHQ",
+          "file_name": "drill01.avif",
+          "title": "Cordless Drill"
+        },
+        "category": {
+          "id": "01M92X5QKX4CMW1RKPTWQ13NXE",
+          "name": "Drill"
+        },
+        "brand": {
+          "id": "01M92X5QD8GGB6BENTH831J636",
+          "name": "ForgeFlex Tools"
+        }
+      },
+      {
+        "id": "01M92X5QN71CW5E6RJH931A9KE",
+        "name": "Cordless Drill 24V"... [4004 more chars]

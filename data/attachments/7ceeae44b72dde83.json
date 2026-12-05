@@ -1,0 +1,22 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Sat, 05 Dec 2026 10:50:01 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "subject": "Order question",
+    "message": "Where is my order?",
+    "name": "Visitor",
+    "email": "visitor.d865c6758f@example.test",
+    "status": "NEW",
+    "id": "01m92x6ezem9tgk1dftxm1r7y4",
+    "created_at": "2026-12-05 10:50:01"
+  }
+}
