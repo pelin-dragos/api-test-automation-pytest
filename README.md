@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/pelin-dragos/api-test-automation-pytest/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/pelin-dragos/api-test-automation-pytest/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Allure report](https://img.shields.io/badge/report-Allure-purple.svg)](https://pelin-dragos.github.io/api-test-automation-pytest/)
 
 API test automation for [Toolshop 2.0](https://github.com/testsmith-io/practice-software-testing), an open-source practice web shop, built with Python, pytest and httpx. It is written as a team would write it: independent tests, typed framework, tests for the framework itself, a quality gate in CI and a published report.
 
@@ -29,7 +30,7 @@ The suite documents **36 defects** of Toolshop 2.0 ([docs/defects.md](docs/defec
 
 ## How to read a report
 
-After every run on `main` the Allure report is published (see [docs/ci-cd.md](docs/ci-cd.md)); every run also keeps its raw results as a workflow artifact. In the report:
+After every run on `main` the [Allure report](https://pelin-dragos.github.io/api-test-automation-pytest/) is published (see [docs/ci-cd.md](docs/ci-cd.md)); every run also keeps its raw results as a workflow artifact. In the report:
 
 - **Suites / Behaviors:** tests by area and by severity (the severity is the test's risk level).
 - **A test's steps:** every HTTP exchange is a step, with the request and response attached (tokens and passwords are masked).
