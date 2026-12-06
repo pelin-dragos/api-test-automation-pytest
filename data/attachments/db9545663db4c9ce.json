@@ -1,0 +1,57 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Sun, 06 Dec 2026 10:30:18 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 1,
+    "data": [
+      {
+        "id": "01m95ef2pf8vgh39gmwc3580ag",
+        "user_id": "01m95ef2h6cejtngdh31718v87",
+        "invoice_number": "INV-2026000012",
+        "invoice_date": "2026-12-06 10:30:18",
+        "status": "AWAITING_FULFILLMENT",
+        "total": 52.66,
+        "subtotal": 52.66,
+        "billing_street": "Main Street 1",
+        "billing_city": "Amsterdam",
+        "billing_state": "NH",
+        "billing_country": "NL",
+        "billing_postal_code": "1011AB",
+        "additional_discount_percentage": null,
+        "additional_discount_amount": 0,
+        "invoicelines": [
+          {
+            "id": "01m95ef2pj2hyt4m2ysncs18t8",
+            "invoice_id": "01m95ef2pf8vgh39gmwc3580ag",
+            "product_id": "01M95EEHM4RC7R94WN4Y4QS2S0",
+            "unit_price": 12.18,
+            "quantity": 2,
+            "discount_percentage": null,
+            "discounted_price": null,
+            "product": {
+              "id": "01M95EEHM4RC7R94WN4Y4QS2S0",
+              "name": "Wood Saw",
+              "price": 12.18,
+              "co2_rating": "B",
+              "in_stock": null,
+              "is_eco_friendly": true,
+              "product_image": {
+                "id": "01M95EEHKWZR1PE05CG2BBRRTW",
+                "by_name": "Jonathan Cooper",
+                "by_url": "https://unsplash.com/@theshuttervision",
+                "source_name": "Unsplash",
+                "source_url": "https://unsplash.com/photos/fTpzd-PjyDQ",
+                "file_name": "saw01.avif",
+                "title": "Wood Saw"
+              }
+            }
+          }... [41300 more chars]

@@ -1,0 +1,17 @@
+{
+  "headers": {
+    "host": "localhost:8091",
+    "accept-encoding": "gzip, deflate",
+    "connection": "keep-alive",
+    "user-agent": "python-httpx/0.29.0",
+    "accept": "application/json",
+    "content-length": "171",
+    "content-type": "application/json"
+  },
+  "body": {
+    "subject": "Order question",
+    "message": "Where is my order?",
+    "name": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "email": "visitor.84cdc5feb9@example.test"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Sun, 06 Dec 2026 10:30:20 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "id": "01m95ef5a5hq665dbs5nkz0hw7",
+    "invoice_date": "2026-12-06 10:30:20",
+    "additional_discount_percentage": null,
+    "additional_discount_amount": 0,
+    "eco_discount_percentage": 0,
+    "eco_discount_amount": 0,
+    "invoice_number": "INV-2026000033",
+    "billing_street": "Main Street 1",
+    "billing_city": "Amsterdam",
+    "billing_state": "NH",
+    "billing_country": "NL",
+    "billing_postal_code": "1011AB",
+    "subtotal": 14.15,
+    "total": 14.15,
+    "status": "COMPLETED",
+    "status_message": null,
+    "is_guest": 0,
+    "customer_email": null,
+    "customer_first_name": null,
+    "customer_last_name": null,
+    "created_at": "2026-12-06T10:30:20.000000Z",
+    "user_id": "01m95ef5724ns3vmxa218k2rp1",
+    "invoicelines": [
+      {
+        "id": "01m95ef5a8n9ntd2hsjt1n3412",
+        "invoice_id": "01m95ef5a5hq665dbs5nkz0hw7",
+        "product_id": "01M95EEHKZA1YV4NYHDYNCAXSD",
+        "unit_price": 14.15,
+        "quantity": 1,
+        "discount_percentage": null,
+        "discounted_price": null,
+        "product": {
+          "id": "01M95EEHKZA1YV4NYHDYNCAXSD",
+          "name": "Combination Pliers",
+          "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris viverra felis nec pellentesque feugiat. Donec faucibus arcu maximus, convallis nisl eu, placerat dolor. Morbi finibus neque nec tincidunt pharetra. Sed eget tortor malesuada, mollis enim id, condimentum nisi. In viverra quam at bibendum ultricies. Aliquam quis eros ex. Etiam at pretium massa, ut pharetra tortor. Sed vel metus sem. Suspendisse ac molestie turpis. Duis luctus... [871 more chars]

@@ -1,0 +1,45 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Sun, 06 Dec 2026 10:30:11 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 1,
+    "data": [
+      {
+        "id": "01M95EEHM6FATSNMVEE6F78E1D",
+        "name": "Phillips Screwdriver",
+        "description": "Sed posuere libero diam, vel mollis nulla malesuada vel. In hac habitasse platea dictumst. Proin quis sollicitudin lectus. Cras et posuere nisi. Curabitur nibh felis, sagittis id vulputate a, tempus at diam. Vestibulum molestie quis nunc in tincidunt. Vestibulum vestibulum suscipit enim id molestie. Morbi vitae nibh nibh. Cras et orci aliquet, euismod lorem eu, tincidunt orci. Sed hendrerit mattis tellus vitae vestibulum. Donec posuere elit quis condimentum porta. Pellentesque sit amet pellentesque elit, tincidunt luctus lectus. Ut porta orci sed nisi condimentum, et egestas mauris facilisis. In mollis lectus sapien, a laoreet lorem tincidunt sed.",
+        "price": 4.92,
+        "is_location_offer": true,
+        "is_rental": false,
+        "co2_rating": "C",
+        "in_stock": true,
+        "is_eco_friendly": false,
+        "product_image": {
+          "id": "01M95EEHKWZR1PE05CG2BBRRV0",
+          "by_name": "Tekton",
+          "by_url": "https://unsplash.com/@tekton_tools",
+          "source_name": "Unsplash",
+          "source_url": "https://unsplash.com/photos/jlY6nV_STIw",
+          "file_name": "screwdriver01.avif",
+          "title": "Phillips Screwdriver"
+        },
+        "category": {
+          "id": "01M95EEHKTJAEGXSMAHRM32S10",
+          "name": "Screwdriver"
+        },
+        "brand": {
+          "id": "01M95EEHE8ZPHE69X5ZQ0F8PR5",
+          "name": "ForgeFlex Tools"
+        }
+      },
+      {
+        "id": "01M95EEHM... [6301 more chars]

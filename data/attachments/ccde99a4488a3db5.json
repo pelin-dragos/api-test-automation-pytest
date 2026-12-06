@@ -1,0 +1,17 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "no-cache, private",
+    "date": "Sun, 06 Dec 2026 10:30:12 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "message": [
+      "The message field must not be greater than 250 characters."
+    ]
+  }
+}

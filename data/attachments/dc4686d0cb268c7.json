@@ -1,0 +1,47 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Sun, 06 Dec 2026 10:30:09 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "id": "01M95EEHM3JQTQ2DK1H1PWQMA7",
+    "name": "Thor Hammer",
+    "description": "Donec malesuada tempus purus. Integer sit amet arcu magna. Sed vel laoreet ligula, non sollicitudin ex. Mauris euismod ac dolor venenatis lobortis. Aliquam iaculis at diam nec accumsan. Ut sodales sed elit et imperdiet. Maecenas vitae molestie mauris. Integer quis placerat libero, in finibus diam. Interdum et malesuada fames ac ante ipsum primis in faucibus.",
+    "stock": 25,
+    "price": 11.14,
+    "is_location_offer": false,
+    "is_rental": false,
+    "co2_rating": "D",
+    "brand_id": "01M95EEHE8ZPHE69X5ZQ0F8PR5",
+    "category_id": "01M95EEHKTJAEGXSMAHRM32S0X",
+    "product_image_id": "01M95EEHKWZR1PE05CG2BBRRTR",
+    "in_stock": true,
+    "is_eco_friendly": false,
+    "product_image": {
+      "id": "01M95EEHKWZR1PE05CG2BBRRTR",
+      "by_name": "ANIRUDH",
+      "by_url": "https://unsplash.com/@lanirudhreddy",
+      "source_name": "Unsplash",
+      "source_url": "https://unsplash.com/photos/3esjG-nlgyk",
+      "file_name": "hammer04.avif",
+      "title": "Hammer"
+    },
+    "category": {
+      "id": "01M95EEHKTJAEGXSMAHRM32S0X",
+      "name": "Hammer",
+      "slug": "hammer",
+      "parent_id": "01M95EEHKR9C58XXYAXSVBPWQ6"
+    },
+    "brand": {
+      "id": "01M95EEHE8ZPHE69X5ZQ0F8PR5",
+      "name": "ForgeFlex Tools"
+    }
+  }
+}
