@@ -1,0 +1,30 @@
+name: Security
+
+# Static analysis, dependency, configuration and secret scans, with the policy of
+# https://github.com/pelin-dragos/security-automation-ci (a new high or critical finding fails).
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: security-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  security:
+    uses: pelin-dragos/security-automation-ci/.github/workflows/scan-repository.yml@e8b72c790276c0d10e83808cdbf2db73cb499162 # v1.0.0
+    with:
+      target: project-1
+      tooling-ref: e8b72c790276c0d10e83808cdbf2db73cb499162 # v1.0.0, the same commit as above
+      # Pull requests from forks and from Dependabot get no write token, so only other
+      # events upload to code scanning. Every run keeps the report as an artifact.
+      upload-sarif: ${{ github.event_name != 'pull_request' }}
+    permissions:
+      contents: read
+      security-events: write # the called workflow uploads SARIF
