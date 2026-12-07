@@ -5,6 +5,10 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    # Wait a week after a release before proposing it: compromised releases are usually
+    # withdrawn within days.
+    cooldown:
+      default-days: 7
     groups:
       actions:
         patterns: ["*"]
@@ -17,6 +21,10 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    # Wait a week after a release before proposing it: compromised releases are usually
+    # withdrawn within days.
+    cooldown:
+      default-days: 7
     groups:
       dev-tools:
         dependency-type: development
