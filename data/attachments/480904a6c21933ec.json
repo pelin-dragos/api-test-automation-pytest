@@ -1,0 +1,48 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Mon, 07 Dec 2026 09:55:54 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 2,
+    "data": [
+      {
+        "id": "01M97YWE8VZA0EYFG81NW36H2P",
+        "name": "Cordless Drill 24V",
+        "description": "Aenean vel dolor eu erat rutrum dapibus. Aenean consectetur velit in quam pulvinar volutpat. Etiam at laoreet augue. Sed sed diam venenatis, pharetra quam a, consectetur massa. Vivamus purus enim, placerat non augue eu, viverra sagittis purus. Sed dictum massa ac orci posuere, pulvinar dignissim est mattis. Curabitur at convallis ipsum. Donec id arcu vel massa tincidunt porta. Nullam quis accumsan mauris.",
+        "price": 66.54,
+        "is_location_offer": false,
+        "is_rental": false,
+        "co2_rating": "E",
+        "in_stock": true,
+        "is_eco_friendly": false,
+        "product_image": {
+          "id": "01M97YWE72TZE74M557TD973Z9",
+          "by_name": "NeONBRAND",
+          "by_url": "https://unsplash.com/@neonbrand",
+          "source_name": "Unsplash",
+          "source_url": "https://unsplash.com/photos/CuDoRFyTkAQ",
+          "file_name": "drill02.avif",
+          "title": "Cordless Drill"
+        },
+        "category": {
+          "id": "01M97YWE700C2FTFMY3WQCD6E1",
+          "name": "Drill",
+          "slug": "drill"
+        },
+        "brand": {
+          "id": "01M97YWDZNPEZV21J9MQSSFKQ5",
+          "name": "ForgeFlex Tools"
+        }
+      },
+      {
+        "id": "01M97YWE8M4X02KP4HTP7FZ8RJ",
+        "name": "Leather toolbelt",
+        "description": "Aliquam molestie congue efficitur. Nunc molestie malesuada eleifend. Vestibulum non accumsan magna, at lacinia nunc. In laoreet vitae nisi ut feugiat. Quisque... [12029 more chars]

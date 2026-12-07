@@ -1,0 +1,45 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Mon, 07 Dec 2026 09:55:59 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "id": "01m97ywyygb2yty39j963kdw5e",
+    "user_id": "01m97ywytsds6vpjjnscrzt8z6",
+    "name": null,
+    "email": null,
+    "subject": "Reopen",
+    "message": "message",
+    "status": "NEW",
+    "created_at": "2026-12-07 09:55:59",
+    "user": {
+      "id": "01m97ywytsds6vpjjnscrzt8z6",
+      "provider": null,
+      "first_name": "Test",
+      "last_name": "User",
+      "phone": null,
+      "dob": "1990-05-05",
+      "email": "qa.bd3f811537f6@example.test",
+      "totp_enabled": false,
+      "created_at": "2026-12-07 09:55:58",
+      "address": {
+        "street": null,
+        "city": null,
+        "state": null,
+        "country": null,
+        "postal_code": null
+      },
+      "enabled": true,
+      "role": "user",
+      "failed_login_attempts": 0
+    },
+    "replies": []
+  }
+}

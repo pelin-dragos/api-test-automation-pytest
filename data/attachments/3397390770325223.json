@@ -1,0 +1,46 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Mon, 07 Dec 2026 09:55:55 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 1,
+    "data": [
+      {
+        "id": "01M97YWE7ZW780ZMND6PSEQHJB",
+        "name": "Measuring Tape",
+        "description": "Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nunc eu orci orci. Mauris maximus ligula sed eros faucibus maximus. Aliquam vitae iaculis mi. In sit amet nulla gravida, egestas risus ut, condimentum dolor. Phasellus vulputate, ligula at eleifend congue, mauris justo lobortis justo, id mattis massa orci in quam. Fusce sit amet enim id tellus facilisis fermentum vitae eget velit. Quisque accumsan, libero ut ullamcorper aliquet, orci mauris imperdiet quam, quis ultricies elit elit quis arcu. Integer scelerisque nulla vel magna porttitor commodo.",
+        "price": 10.07,
+        "is_location_offer": false,
+        "is_rental": false,
+        "co2_rating": "C",
+        "in_stock": true,
+        "is_eco_friendly": false,
+        "product_image": {
+          "id": "01M97YWE72TZE74M557TD973ZK",
+          "by_name": "Diana Polekhina",
+          "by_url": "https://unsplash.com/@diana_pole",
+          "source_name": "Unsplash",
+          "source_url": "https://unsplash.com/photos/silver-and-black-necklace-on-yellow-textile-iUfusOthmgQ",
+          "file_name": "measure02.avif",
+          "title": "Measuring Tape"
+        },
+        "category": {
+          "id": "01M97YWE700C2FTFMY3WQCD6DX",
+          "name": "Measures",
+          "slug": "measures"
+        },
+        "brand": {
+          "id": "01M97YWDZNPEZV21J9MQSSFKQ5",
+          "name": "ForgeFlex Tools"
+        }
+      },
+      {
+        "id": "01M97Y... [12693 more chars]
