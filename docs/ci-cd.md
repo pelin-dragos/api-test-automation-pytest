@@ -54,3 +54,11 @@ Also after publishing: Settings → Pages → Source "Deploy from a branch" → 
 ## Not verified locally
 
 The workflow cannot run before the repository is on GitHub. Verified here: YAML parses, the commands in each step run on the local stack, unit tests pass on Python 3.12 and 3.15, and every pinned SHA resolves to its release tag. Not verified: Python 3.14 (not installed here), the Pages publish job, and the first matrix run on GitHub.
+
+## Security scan
+
+A separate workflow, `.github/workflows/security.yml`, calls the reusable scan of
+[security-automation-ci](https://github.com/pelin-dragos/security-automation-ci), pinned to its
+release `v1.0.0`: Semgrep, Trivy and a check for committed secrets, on every pull request and
+on `main`. A new high or critical finding fails it. It is not a required check of the branch
+ruleset. Exceptions are decided in that repository, with an owner, a reason and an expiry date.
