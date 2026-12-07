@@ -1,0 +1,12 @@
+{
+  "headers": {
+    "host": "localhost:8091",
+    "accept": "application/json",
+    "content-length": "76",
+    "content-type": "application/json"
+  },
+  "body": {
+    "email": "qa.2a6eb7ce1965@example.test",
+    "password": "***"
+  }
+}

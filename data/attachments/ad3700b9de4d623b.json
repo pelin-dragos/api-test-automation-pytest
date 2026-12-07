@@ -1,0 +1,37 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Mon, 07 Dec 2026 11:41:19 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 1,
+    "data": [
+      {
+        "id": "01M984XKEHEMB2TR140YQDC20E",
+        "name": "Claw Hammer with Shock Reduction Grip",
+        "description": "Nam efficitur, turpis molestie bibendum lobortis, risus arcu congue tortor, id consequat nibh sem a libero. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Aenean non tincidunt tortor, vel ultricies tortor. Vivamus pulvinar efficitur arcu sit amet accumsan. Aenean dui erat, bibendum at dapibus in, feugiat non eros. Duis sodales felis ex, quis ullamcorper odio interdum non. Ut viverra magna eu augue luctus, quis convallis lectus auctor. Duis ultrices erat urna. Aliquam augue odio, mattis vitae finibus in, pellentesque nec dui. Curabitur nec odio in augue posuere posuere. Vivamus ante est, iaculis ut interdum et, hendrerit ac ante. Fusce ac venenatis neque, id fermentum nulla. Quisque tristique ornare nisi, vitae convallis dui faucibus quis. Vestibulum vel dapibus dolor.",
+        "price": 13.41,
+        "is_location_offer": true,
+        "is_rental": false,
+        "co2_rating": "D",
+        "in_stock": true,
+        "is_eco_friendly": false,
+        "product_image": {
+          "id": "01M984XKE8EFX683EAGHGX2060",
+          "by_name": "iMattSmart",
+          "by_url": "https://unsplash.com/@imattsmart",
+          "source_name": "Unsplash",
+          "source_url": "https://unsplash.com/photos/jaLaLQdkBOE",
+          "file_name": "hammer01.avif",
+          "title": "Claw Hammer"
+        },
+        "category": {
+          "id": "01M984XKE6XRCNYF1CKZM5PW2P",
+          "name": "... [9752 more chars]

@@ -1,0 +1,47 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Mon, 07 Dec 2026 11:41:20 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "id": "01M984XKEFFX29K908AED0SY5E",
+    "name": "Bolt Cutters",
+    "description": "Aliquam viverra scelerisque tempus. Ut vehicula, ex sed elementum rhoncus, sem neque vehicula turpis, sit amet accumsan mauris justo non magna. Cras ut vulputate lectus, sit amet sollicitudin enim. Quisque sit amet turpis ut orci pulvinar vestibulum non at velit. Quisque ultrices malesuada felis non rutrum. Sed molestie lobortis nisl, in varius arcu dictum vel. In sit amet fringilla orci. Quisque ac magna dui. Nam pulvinar nulla sed commodo ultricies. Suspendisse aliquet quis eros sit amet gravida. Aenean vitae arcu in sapien sodales commodo.",
+    "stock": 25,
+    "price": 48.41,
+    "is_location_offer": true,
+    "is_rental": false,
+    "co2_rating": "D",
+    "brand_id": "01M984XK7R8S6TCFX1P2S1F936",
+    "category_id": "01M984XKE6XRCNYF1CKZM5PW2T",
+    "product_image_id": "01M984XKE8EFX683EAGHGX205X",
+    "in_stock": true,
+    "is_eco_friendly": false,
+    "product_image": {
+      "id": "01M984XKE8EFX683EAGHGX205X",
+      "by_name": "Michael Dziedzic",
+      "by_url": "https://unsplash.com/@lazycreekimages",
+      "source_name": "Unsplash",
+      "source_url": "https://unsplash.com/photos/pM9pkc9J918",
+      "file_name": "pliers03.avif",
+      "title": "Bolt cutters"
+    },
+    "category": {
+      "id": "01M984XKE6XRCNYF1CKZM5PW2T",
+      "name": "Pliers",
+      "slug": "pliers",
+      "parent_id": "01M984XKE52WJ87CDQZ5Y4BFN2"
+    },
+    "brand": {
+      "id": "01M984XK7R8S6TCFX1P2S1F936",
+      "name": "MightyCraft Hardware"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "headers": {
+    "host": "localhost:8091",
+    "accept-encoding": "gzip, deflate",
+    "connection": "keep-alive",
+    "user-agent": "python-httpx/0.29.0",
+    "accept": "application/json",
+    "content-length": "257",
+    "content-type": "application/json",
+    "authorization": "***"
+  },
+  "body": {
+    "billing_street": "Main Street 1",
+    "billing_city": "Amsterdam",
+    "billing_state": "NH",
+    "billing_country": "NL",
+    "billing_postal_code": "1011AB",
+    "payment_method": "buy-now-pay-later",
+    "payment_details": {
+      "monthly_installments": 6
+    },
+    "cart_id": "01m984y9hb62b5235nmezd2g5p"
+  }
+}

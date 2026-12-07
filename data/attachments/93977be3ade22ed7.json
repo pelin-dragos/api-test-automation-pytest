@@ -1,0 +1,48 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Mon, 07 Dec 2026 11:41:25 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 4,
+    "data": [
+      {
+        "id": "01M984XKEXEF9SQ67ZPA6C7WJY",
+        "name": "Protective Gloves",
+        "description": "Vivamus vitae nisl vel felis condimentum condimentum. Morbi molestie placerat fermentum. Morbi id dictum ex. Vestibulum ut ex convallis, imperdiet enim bibendum, dictum nulla. Phasellus porttitor molestie est ac tincidunt. Praesent in dolor finibus metus hendrerit sodales non non tellus. Mauris odio justo, tincidunt nec commodo in, semper id ante.",
+        "price": 21.42,
+        "is_location_offer": true,
+        "is_rental": false,
+        "co2_rating": "B",
+        "in_stock": true,
+        "is_eco_friendly": true,
+        "product_image": {
+          "id": "01M984XKE8EFX683EAGHGX2071",
+          "by_name": "Roman Kraft",
+          "by_url": "https://unsplash.com/@iamromankraft",
+          "source_name": "Unsplash",
+          "source_url": "https://unsplash.com/photos/pair-of-brown-and-yellow-leather-gloves-n_vD-7RxA3Q",
+          "file_name": "gloves01.avif",
+          "title": "Protective Gloves"
+        },
+        "category": {
+          "id": "01M984XKE6XRCNYF1CKZM5PW34",
+          "name": "Safety Gear",
+          "slug": "safety-gear"
+        },
+        "brand": {
+          "id": "01M984XK7R8S6TCFX1P2S1F935",
+          "name": "ForgeFlex Tools"
+        }
+      },
+      {
+        "id": "01M984XKEYG3PV9J9FACYFT6B1",
+        "name": "Super-thin Protection Gloves",
+        "description": "Quisque quis egestas lacus, vel lacinia tortor. Phasellus consectetur enim ut est luctus scelerisque. Morbi vestibulum, dui nec vehicula pharetra,... [11862 more chars]
