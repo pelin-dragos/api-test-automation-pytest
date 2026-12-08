@@ -1,0 +1,36 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Tue, 08 Dec 2026 13:20:58 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 4,
+    "data": [
+      {
+        "id": "01M9AX0KZS9VW1SJPHAQMWP8YC",
+        "name": "Open-end Spanners (Set)",
+        "description": "Donec sit amet auctor ex, non pellentesque nisl. Integer dignissim, sapien sit amet bibendum porttitor, justo elit lobortis erat, non hendrerit nisl nunc lobortis lacus. Pellentesque tempor metus felis, eu dapibus sem viverra vel. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Sed cursus molestie sem at feugiat. Nam suscipit, augue non dignissim molestie, arcu nunc suscipit risus, vitae vehicula risus tortor ut justo. Cras sed eros id orci laoreet ultricies. Phasellus lacinia euismod odio at sagittis. Nullam faucibus finibus vehicula. Aenean mauris risus, porttitor sodales consequat sed, lobortis nec massa. Duis quis ante ultrices, lacinia lacus nec, rhoncus libero. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nunc pellentesque quam sed ligula porttitor, id aliquam eros placerat.",
+        "price": 38.51,
+        "is_location_offer": false,
+        "is_rental": false,
+        "co2_rating": "D",
+        "in_stock": true,
+        "is_eco_friendly": false,
+        "product_image": {
+          "id": "01M9AX0KZBHKKZXV35B8WPSJE0",
+          "by_name": "Akshat Swaminath",
+          "by_url": "https://unsplash.com/@akshat_swaminath",
+          "source_name": "Unsplash",
+          "source_url": "https://unsplash.com/photos/hg34mNWFRaI",
+          "file_name": "wrench03.avif",
+          "title": "Open-end spanners (Set)"
+        },
+        "category": {
+       ... [12054 more chars]

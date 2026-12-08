@@ -1,0 +1,20 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "no-cache, private",
+    "date": "Tue, 08 Dec 2026 13:20:58 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "message": "The selected email is invalid.",
+    "errors": {
+      "email": [
+        "The selected email is invalid."
+      ]
+    }
+  }
+}

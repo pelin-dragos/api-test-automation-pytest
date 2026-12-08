@@ -1,0 +1,21 @@
+{
+  "headers": {
+    "host": "localhost:8091",
+    "accept-encoding": "gzip, deflate",
+    "connection": "keep-alive",
+    "user-agent": "python-httpx/0.29.0",
+    "accept": "application/json",
+    "content-length": "205",
+    "content-type": "application/json",
+    "authorization": "***"
+  },
+  "body": {
+    "billing_street": "Main Street 1",
+    "billing_state": "NH",
+    "billing_country": "NL",
+    "billing_postal_code": "1011AB",
+    "payment_method": "cash-on-delivery",
+    "payment_details": {},
+    "cart_id": "01m9ax1c6p91xykxd60edkza6b"
+  }
+}

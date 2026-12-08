@@ -1,0 +1,47 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Tue, 08 Dec 2026 13:20:58 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 6,
+    "data": [
+      {
+        "id": "01M9AX0M0DC3RQFDD8M4JRB7WV",
+        "name": "Cordless Drill 12V",
+        "description": "Sed viverra nec massa eget imperdiet. In hac habitasse platea dictumst. Donec interdum magna vitae lectus commodo scelerisque. Mauris non placerat sem. Vivamus sodales vel nibh facilisis pellentesque. Ut ut egestas mi. Sed quis tellus ut dolor aliquam semper sed quis arcu. Vivamus mi ipsum, rutrum id varius sit amet, tempus at nibh. Sed consequat mauris nulla, id sodales sapien malesuada a. Nulla id justo eget justo pharetra lacinia. Vestibulum ultrices, lacus sed pellentesque interdum, augue libero posuere lorem, et vehicula orci odio et nulla.",
+        "price": 46.5,
+        "is_location_offer": true,
+        "is_rental": false,
+        "co2_rating": "E",
+        "in_stock": true,
+        "is_eco_friendly": false,
+        "product_image": {
+          "id": "01M9AX0KZBHKKZXV35B8WPSJEA",
+          "by_name": "Manik Roy",
+          "by_url": "https://unsplash.com/@pixnum",
+          "source_name": "Unsplash",
+          "source_url": "https://unsplash.com/photos/_UGTrlvki_A",
+          "file_name": "drill04.avif",
+          "title": "Cordless Drill"
+        },
+        "category": {
+          "id": "01M9AX0KZ9X81QS48BKCG021H0",
+          "name": "Drill"
+        },
+        "brand": {
+          "id": "01M9AX0KQ6TXWEBGNVCAWJSD7F",
+          "name": "MightyCraft Hardware"
+        }
+      },
+      {
+        "id": "01M9AX0M0DC3RQFDD8M4JRB7WW",
+        "name": "Excavator",
+        "description": "Aliquam tempus consequat ligula rutrum consequat.... [3607 more chars]
