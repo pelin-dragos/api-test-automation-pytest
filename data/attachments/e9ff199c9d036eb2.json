@@ -1,0 +1,48 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Wed, 09 Dec 2026 14:59:09 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 4,
+    "data": [
+      {
+        "id": "01M9DN18WCG72SNF010SHJHBQM",
+        "name": "Cross-head screws",
+        "description": "Sed cursus nibh eros, nec placerat diam vestibulum sed. Nulla at dapibus mauris. Sed a ornare lorem, nec tempus lacus. Donec a sem molestie, aliquam est eu, mollis urna. Vestibulum sed lacinia urna. Quisque porta justo eget ex cursus, et eleifend mi lobortis. Donec ornare velit elit, vel dapibus quam malesuada nec. Mauris egestas ligula urna, eu lacinia nulla scelerisque a. Suspendisse sit amet congue justo, quis luctus mi.",
+        "price": 7.99,
+        "is_location_offer": false,
+        "is_rental": false,
+        "co2_rating": "C",
+        "in_stock": true,
+        "is_eco_friendly": false,
+        "product_image": {
+          "id": "01M9DN18VFGP95HPEYAZJD0N98",
+          "by_name": "Milad Fallah",
+          "by_url": "https://unsplash.com/@miladfallah90",
+          "source_name": "Unsplash",
+          "source_url": "https://unsplash.com/photos/silver-screw-lot-on-brown-wooden-table-wwZYL4BYFto",
+          "file_name": "fasteners03.avif",
+          "title": "Cross-head screws"
+        },
+        "category": {
+          "id": "01M9DN18VD4KZSM5S4YJRC5FB5",
+          "name": "Fasteners",
+          "slug": "fasteners"
+        },
+        "brand": {
+          "id": "01M9DN18MX5XAP3CRSJW1SH5CZ",
+          "name": "ForgeFlex Tools"
+        }
+      },
+      {
+        "id": "01M9DN18WD8CFV71RPYE9PZRAC",
+        "name": "Flat-Head Wood Screws",
+        "description": "Nullam ac ligula sagittis, dapibus tortor at, hendrerit leo. Nam tempus lor... [11324 more chars]

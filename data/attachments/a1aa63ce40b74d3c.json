@@ -1,0 +1,48 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Wed, 09 Dec 2026 14:59:12 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 4,
+    "data": [
+      {
+        "id": "01M9DN18W5WDYH33ED7HAHFPM5",
+        "name": "Square Ruler",
+        "description": "In elementum arcu vel pellentesque dignissim. Praesent est nisl, eleifend a mi at, tempor vehicula libero. Etiam sed tortor luctus, fringilla leo sed, dignissim dui. Integer interdum nunc ac mauris fermentum, nec dapibus ex facilisis. Proin eleifend blandit ipsum. Cras iaculis eget sem ut ornare. Morbi eleifend elementum elit quis ornare. Integer a nulla sit amet dui varius auctor scelerisque at lectus. Donec vitae ipsum ullamcorper, rutrum ex vel, suscipit nisi. Suspendisse potenti. Cras condimentum erat vel imperdiet gravida.",
+        "price": 15.75,
+        "is_location_offer": false,
+        "is_rental": false,
+        "co2_rating": "C",
+        "in_stock": true,
+        "is_eco_friendly": false,
+        "product_image": {
+          "id": "01M9DN18VFGP95HPEYAZJD0N90",
+          "by_name": "Markus Spiske",
+          "by_url": "https://unsplash.com/@markusspiske",
+          "source_name": "Unsplash",
+          "source_url": "https://unsplash.com/photos/brown-ruler-with-stand-pwpVGQ-A5qI",
+          "file_name": "measure04.avif",
+          "title": "Square Ruler"
+        },
+        "category": {
+          "id": "01M9DN18VD4KZSM5S4YJRC5FAW",
+          "name": "Measures",
+          "slug": "measures"
+        },
+        "brand": {
+          "id": "01M9DN18MX5XAP3CRSJW1SH5CZ",
+          "name": "ForgeFlex Tools"
+        }
+      },
+      {
+        "id": "01M9DN18VNZNS1DXGNHFS60ZB3",
+        "name": "Long Nose Pliers",
+        "description": "Pha... [13099 more chars]

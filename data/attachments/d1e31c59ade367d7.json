@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "host": "localhost:8091",
+    "accept-encoding": "gzip, deflate",
+    "connection": "keep-alive",
+    "user-agent": "python-httpx/0.29.0",
+    "accept": "application/json",
+    "content-length": "58",
+    "content-type": "application/json"
+  },
+  "body": {
+    "product_id": "01M9DN18VKWW47BEF499CRN7G8",
+    "quantity": "3"
+  }
+}
