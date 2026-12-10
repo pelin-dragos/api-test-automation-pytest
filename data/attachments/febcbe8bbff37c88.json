@@ -1,0 +1,48 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Thu, 10 Dec 2026 16:59:09 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 6,
+    "data": [
+      {
+        "id": "01M9GE9GXFCY9HF273F8395HEH",
+        "name": "Random Orbit Sander",
+        "description": "Sed nec luctus sem. Nunc et nibh massa. Curabitur laoreet, ligula ut aliquam blandit, turpis nibh scelerisque tortor, sit amet scelerisque ligula odio at neque. Nulla facilisi. Etiam ac dui sit amet est dapibus lacinia in quis odio. Cras pharetra tempor tincidunt. Donec dignissim dignissim urna a euismod. Integer non eros non turpis pharetra laoreet sed non mi.",
+        "price": 100.79,
+        "is_location_offer": false,
+        "is_rental": false,
+        "co2_rating": "E",
+        "in_stock": true,
+        "is_eco_friendly": false,
+        "product_image": {
+          "id": "01M9GE9GVNW3ARGH3JN2PH8G52",
+          "by_name": "Adi Goldstein",
+          "by_url": "https://unsplash.com/@adigold1",
+          "source_name": "Unsplash",
+          "source_url": "https://unsplash.com/photos/aO4c6o4H2MI",
+          "file_name": "sander03.avif",
+          "title": "Random orbit sander"
+        },
+        "category": {
+          "id": "01M9GE9GVKKKGDN1KX8DA9ERAC",
+          "name": "Sander",
+          "slug": "sander"
+        },
+        "brand": {
+          "id": "01M9GE9GM6CM8NKA10R3BX6EH5",
+          "name": "ForgeFlex Tools"
+        }
+      },
+      {
+        "id": "01M9GE9GXJSC0P4P5BR26BQ04A",
+        "name": "Cordless Drill 18V",
+        "description": "Maecenas sed maximus dolor, et interdum odio. Nullam et tellus elit. Sed nec sollicitudin nibh. Nam sed turpis at dui hendrerit auctor. Vestibulum vel ultricies lacus. In augue est, porta ... [5555 more chars]

@@ -1,0 +1,67 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Thu, 10 Dec 2026 16:59:05 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": [
+    {
+      "id": "01M9GE9GVG2K29VW518KXFPEV2",
+      "name": "Hand Tools",
+      "slug": "hand-tools",
+      "parent_id": null,
+      "sub_categories": [
+        {
+          "id": "01M9GE9GVKKKGDN1KX8DA9ERA4",
+          "name": "Hammer",
+          "slug": "hammer",
+          "parent_id": "01M9GE9GVG2K29VW518KXFPEV2",
+          "sub_categories": []
+        },
+        {
+          "id": "01M9GE9GVKKKGDN1KX8DA9ERA5",
+          "name": "Hand Saw",
+          "slug": "hand-saw",
+          "parent_id": "01M9GE9GVG2K29VW518KXFPEV2",
+          "sub_categories": []
+        },
+        {
+          "id": "01M9GE9GVKKKGDN1KX8DA9ERA6",
+          "name": "Wrench",
+          "slug": "wrench",
+          "parent_id": "01M9GE9GVG2K29VW518KXFPEV2",
+          "sub_categories": []
+        },
+        {
+          "id": "01M9GE9GVKKKGDN1KX8DA9ERA7",
+          "name": "Screwdriver",
+          "slug": "screwdriver",
+          "parent_id": "01M9GE9GVG2K29VW518KXFPEV2",
+          "sub_categories": []
+        },
+        {
+          "id": "01M9GE9GVKKKGDN1KX8DA9ERA8",
+          "name": "Pliers",
+          "slug": "pliers",
+          "parent_id": "01M9GE9GVG2K29VW518KXFPEV2",
+          "sub_categories": []
+        },
+        {
+          "id": "01M9GE9GVKKKGDN1KX8DA9ERA9",
+          "name": "Chisels",
+          "slug": "chisels",
+          "parent_id": "01M9GE9GVG2K29VW518KXFPEV2",
+          "sub_categories": []
+        },
+        {
+          "id": "01M9GE9GVKKKGDN1KX8DA9ERAA",
+          "name": "Measures",
+          "slug": "measures",
+          "parent_id": "01M9GE9GVG2K29VW518KXFPEV2",
+          "sub_categories": [... [2270 more chars]

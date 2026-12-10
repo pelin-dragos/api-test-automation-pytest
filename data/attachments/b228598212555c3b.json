@@ -1,0 +1,45 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Thu, 10 Dec 2026 16:59:13 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "id": "01m9gea32xm83m653j1w4exbct",
+    "user_id": "01m9gea2zp676cmjxqd7rwwxka",
+    "name": null,
+    "email": null,
+    "subject": "Workflow",
+    "message": "message",
+    "status": "IN_PROGRESS",
+    "created_at": "2026-12-10 16:59:13",
+    "user": {
+      "id": "01m9gea2zp676cmjxqd7rwwxka",
+      "provider": null,
+      "first_name": "Test",
+      "last_name": "User",
+      "phone": null,
+      "dob": "1990-05-05",
+      "email": "qa.88699fbf5f3d@example.test",
+      "totp_enabled": false,
+      "created_at": "2026-12-10 16:59:13",
+      "address": {
+        "street": null,
+        "city": null,
+        "state": null,
+        "country": null,
+        "postal_code": null
+      },
+      "enabled": true,
+      "role": "user",
+      "failed_login_attempts": 0
+    },
+    "replies": []
+  }
+}

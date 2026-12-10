@@ -1,0 +1,56 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Thu, 10 Dec 2026 16:59:18 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 1,
+    "data": [
+      {
+        "id": "01m9gea7pr9jqbpp2mchqe33w3",
+        "user_id": "01m9gea7gxzca942rs4zzb6kd1",
+        "invoice_number": "INV-2026000011",
+        "invoice_date": "2026-12-10 16:59:18",
+        "status": "AWAITING_FULFILLMENT",
+        "total": 128.05,
+        "subtotal": 150.65,
+        "billing_street": "Main Street 1",
+        "billing_city": "Amsterdam",
+        "billing_state": "NH",
+        "billing_country": "NL",
+        "billing_postal_code": "1011AB",
+        "additional_discount_percentage": 15,
+        "additional_discount_amount": 22.5975,
+        "invoicelines": [
+          {
+            "id": "01m9gea7q057tg9xp6zz1rk6ns",
+            "invoice_id": "01m9gea7pr9jqbpp2mchqe33w3",
+            "product_id": "01M9GE9GVT08Y1HVWZ48RHRAR9",
+            "unit_price": 14.15,
+            "quantity": 1,
+            "discount_percentage": null,
+            "discounted_price": null,
+            "product": {
+              "id": "01M9GE9GVT08Y1HVWZ48RHRAR9",
+              "name": "Combination Pliers",
+              "price": 14.15,
+              "co2_rating": "D",
+              "in_stock": null,
+              "is_eco_friendly": false,
+              "product_image": {
+                "id": "01M9GE9GVNW3ARGH3JN2PH8G4D",
+                "by_name": "Helinton Fantin",
+                "by_url": "https://unsplash.com/@fantin",
+                "source_name": "Unsplash",
+                "source_url": "https://unsplash.com/photos/W8BNwvOvW4M",
+                "file_name": "pliers01.avif",
+                "title": "Combination pliers"
+              }
+     ... [41309 more chars]
