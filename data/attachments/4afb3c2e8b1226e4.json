@@ -1,0 +1,44 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Fri, 11 Dec 2026 18:18:23 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "id": "01M9K57F0BZAY4ENSY3FA6EW7C",
+    "name": "Long Nose Pliers",
+    "description": "Phasellus consequat fermentum quam id sodales. Curabitur nec dui orci. Fusce id turpis laoreet, lobortis ex non, finibus libero. Vivamus id enim eu nibh placerat maximus. Aenean semper dui a laoreet venenatis. Vestibulum at ligula quam. Donec interdum tristique neque lacinia laoreet. Sed auctor fermentum congue. Integer aliquet vulputate feugiat. Quisque malesuada diam iaculis ornare maximus. Mauris quam massa, sodales at mattis non, consectetur eget magna. Aliquam eget congue metus, sed congue leo. Nam sit amet est id ligula volutpat pharetra non id nisl. Vestibulum ac enim vitae nisi tempus cursus. Aliquam erat volutpat.",
+    "stock": 0,
+    "price": 14.24,
+    "is_location_offer": false,
+    "is_rental": false,
+    "co2_rating": "D",
+    "brand_id": "01M9K57ESPG8ZVX86YB6GM14EA",
+    "category_id": "01M9K57F0417FJKGPWFWZJER7N",
+    "product_image_id": "01M9K57F06ZSHJBKZ15BQBDGRR",
+    "in_stock": false,
+    "is_eco_friendly": false,
+    "product_image": {
+      "id": "01M9K57F06ZSHJBKZ15BQBDGRR",
+      "by_name": "Brett Jordan",
+      "by_url": "https://unsplash.com/@brett_jordan",
+      "source_name": "Unsplash",
+      "source_url": "https://unsplash.com/photos/GamuDTVm02g",
+      "file_name": "pliers04.avif",
+      "title": "Long nose pliers"
+    },
+    "category": {
+      "id": "01M9K57F0417FJKGPWFWZJER7N",
+      "name": "Pliers",
+      "slug": "pliers",
+      "parent_id": "01M9K57F02DFEKC505MWD13NP6"
+    },
+    "brand": {
+      "id": "01M9K57ESPG8ZVX86YB6GM14EA",
+      "name": "MightyCra... [24 more chars]

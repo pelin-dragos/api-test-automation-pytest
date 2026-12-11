@@ -1,0 +1,46 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Fri, 11 Dec 2026 18:18:24 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 4,
+    "data": [
+      {
+        "id": "01M9K57F0XE2DHTW1PBS9NWX6N",
+        "name": "M4 Nuts",
+        "description": "Maecenas viverra et risus non accumsan. Nullam sodales, leo ac hendrerit fermentum, nulla metus mattis sem, eget sagittis dolor nibh ac nisi. In nec gravida ex. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Morbi non pretium erat. Sed ac congue nisl. Aenean egestas ac lorem sit amet facilisis. Nullam porta velit non lorem pulvinar, a laoreet orci posuere. Vestibulum sed tellus porta, aliquet magna ut, tincidunt lectus. Morbi ac quam sed nisi placerat tempus. Nam ultrices dignissim lobortis. Nam ut erat pretium, imperdiet sem vel, volutpat magna. Nam luctus volutpat aliquam.",
+        "price": 4.65,
+        "is_location_offer": false,
+        "is_rental": false,
+        "co2_rating": "C",
+        "in_stock": true,
+        "is_eco_friendly": false,
+        "product_image": {
+          "id": "01M9K57F06ZSHJBKZ15BQBDGT2",
+          "by_name": "Mika Baumeister",
+          "by_url": "https://unsplash.com/@kommumikation",
+          "source_name": "Unsplash",
+          "source_url": "https://unsplash.com/photos/silver-and-black-round-coins-c71yQepDEjo",
+          "file_name": "fasteners05.avif",
+          "title": "M4 Nuts"
+        },
+        "category": {
+          "id": "01M9K57F0417FJKGPWFWZJER80",
+          "name": "Fasteners",
+          "slug": "fasteners"
+        },
+        "brand": {
+          "id": "01M9K57ESPG8ZVX86YB6GM14E9",
+          "name": "ForgeFlex Tools"
+        }
+      },
+      {
+        "id": "01... [12311 more chars]

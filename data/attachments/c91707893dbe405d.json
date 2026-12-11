@@ -1,0 +1,67 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Fri, 11 Dec 2026 18:18:21 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": [
+    {
+      "id": "01M9K57F02DFEKC505MWD13NP6",
+      "name": "Hand Tools",
+      "slug": "hand-tools",
+      "parent_id": null,
+      "sub_categories": [
+        {
+          "id": "01M9K57F0417FJKGPWFWZJER7H",
+          "name": "Hammer",
+          "slug": "hammer",
+          "parent_id": "01M9K57F02DFEKC505MWD13NP6",
+          "sub_categories": []
+        },
+        {
+          "id": "01M9K57F0417FJKGPWFWZJER7J",
+          "name": "Hand Saw",
+          "slug": "hand-saw",
+          "parent_id": "01M9K57F02DFEKC505MWD13NP6",
+          "sub_categories": []
+        },
+        {
+          "id": "01M9K57F0417FJKGPWFWZJER7K",
+          "name": "Wrench",
+          "slug": "wrench",
+          "parent_id": "01M9K57F02DFEKC505MWD13NP6",
+          "sub_categories": []
+        },
+        {
+          "id": "01M9K57F0417FJKGPWFWZJER7M",
+          "name": "Screwdriver",
+          "slug": "screwdriver",
+          "parent_id": "01M9K57F02DFEKC505MWD13NP6",
+          "sub_categories": []
+        },
+        {
+          "id": "01M9K57F0417FJKGPWFWZJER7N",
+          "name": "Pliers",
+          "slug": "pliers",
+          "parent_id": "01M9K57F02DFEKC505MWD13NP6",
+          "sub_categories": []
+        },
+        {
+          "id": "01M9K57F0417FJKGPWFWZJER7P",
+          "name": "Chisels",
+          "slug": "chisels",
+          "parent_id": "01M9K57F02DFEKC505MWD13NP6",
+          "sub_categories": []
+        },
+        {
+          "id": "01M9K57F0417FJKGPWFWZJER7Q",
+          "name": "Measures",
+          "slug": "measures",
+          "parent_id": "01M9K57F02DFEKC505MWD13NP6",
+          "sub_categories": [... [2270 more chars]

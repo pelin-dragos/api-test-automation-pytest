@@ -1,0 +1,17 @@
+{
+  "headers": {
+    "host": "localhost:8091",
+    "accept-encoding": "gzip, deflate",
+    "connection": "keep-alive",
+    "user-agent": "python-httpx/0.29.0",
+    "accept": "application/json",
+    "content-length": "115",
+    "content-type": "application/json"
+  },
+  "body": {
+    "first_name": "Test",
+    "email": "qa.df2e219e37a5@example.test",
+    "password": "***",
+    "dob": "1990-05-05"
+  }
+}
