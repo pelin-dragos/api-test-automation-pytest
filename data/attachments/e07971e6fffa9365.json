@@ -1,0 +1,67 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Sat, 12 Dec 2026 16:59:46 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 1,
+    "data": [
+      {
+        "id": "01m9nk4gzk2yqsjd7twfd6h53b",
+        "user_id": "01m9nk4grxjw20fj2rcrv2f042",
+        "name": null,
+        "email": null,
+        "subject": "Mine",
+        "message": "my message",
+        "status": "NEW",
+        "created_at": "2026-12-12 16:59:46",
+        "user": {
+          "id": "01m9nk4grxjw20fj2rcrv2f042",
+          "provider": null,
+          "first_name": "Test",
+          "last_name": "User",
+          "phone": null,
+          "dob": "1990-05-05",
+          "email": "qa.b91c9c7b5685@example.test",
+          "totp_enabled": false,
+          "created_at": "2026-12-12 16:59:45",
+          "address": {
+            "street": null,
+            "city": null,
+            "state": null,
+            "country": null,
+            "postal_code": null
+          },
+          "enabled": true,
+          "role": "user",
+          "failed_login_attempts": 0
+        }
+      },
+      {
+        "id": "01m9nk4h33288p9nv0k74chwcg",
+        "user_id": "01m9nk4gxg3g16pb2a38xws3qj",
+        "name": null,
+        "email": null,
+        "subject": "Theirs",
+        "message": "their message",
+        "status": "NEW",
+        "created_at": "2026-12-12 16:59:46",
+        "user": {
+          "id": "01m9nk4gxg3g16pb2a38xws3qj",
+          "provider": null,
+          "first_name": "Test",
+          "last_name": "User",
+          "phone": null,
+          "dob": "1990-05-05",
+          "email": "qa.e0507cdead47@example.test",
+          "totp_enabled": false,
+          "created_at": "2026-12-12 16:59:45",
+          "address": {
+            "street": n... [3391 more chars]

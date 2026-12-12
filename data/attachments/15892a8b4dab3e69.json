@@ -1,0 +1,48 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Sat, 12 Dec 2026 16:59:42 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 1,
+    "data": [
+      {
+        "id": "01M9NK47640FCEG886J1GQJMVQ",
+        "name": "Drawer Tool Cabinet",
+        "description": "Curabitur gravida scelerisque mauris maximus fringilla. Maecenas id velit ac ligula porta aliquet at lobortis nunc. Pellentesque euismod volutpat libero. Duis molestie tincidunt hendrerit. Sed luctus, ipsum eget volutpat consequat, dui nibh dictum quam, in ullamcorper nisi justo auctor massa. Sed eu neque arcu. Duis eu ullamcorper risus. Etiam feugiat erat in condimentum ullamcorper.",
+        "price": 89.55,
+        "is_location_offer": false,
+        "is_rental": false,
+        "co2_rating": "B",
+        "in_stock": true,
+        "is_eco_friendly": true,
+        "product_image": {
+          "id": "01M9NK475JH004BHM1G9BYAFCG",
+          "by_name": "Tekton",
+          "by_url": "https://unsplash.com/@tekton_tools",
+          "source_name": "Unsplash",
+          "source_url": "https://unsplash.com/photos/black-and-gray-metal-tool-LtphNTXHQAc",
+          "file_name": "toolcabinet02.avif",
+          "title": "Drawer Tool Cabinet"
+        },
+        "category": {
+          "id": "01M9NK475HPNRXKKGQ4ARTBWVN",
+          "name": "Storage Solutions",
+          "slug": "storage solutions"
+        },
+        "brand": {
+          "id": "01M9NK4709CADPAGKA41SFK0Q5",
+          "name": "MightyCraft Hardware"
+        }
+      },
+      {
+        "id": "01M9NK4765JFZ4GH7FCWE4B7V9",
+        "name": "Tool Cabinet",
+        "description": "Curabitur eu dictum eros. Integer ante neque, viverra ut dapibus eget, scelerisque et erat. Vivamus cursus laoreet dol... [1191 more chars]

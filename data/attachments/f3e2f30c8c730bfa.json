@@ -1,0 +1,39 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Sat, 12 Dec 2026 16:59:47 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "id": "01m9nk4jb3wbr9xa9mbp49d64k",
+    "additional_discount_percentage": null,
+    "lat": null,
+    "lng": null,
+    "cart_items": [
+      {
+        "id": "01m9nk4jbptt7nfe67yx7nrrbm",
+        "quantity": 1,
+        "discount_percentage": null,
+        "cart_id": "01m9nk4jb3wbr9xa9mbp49d64k",
+        "product_id": "01M9NK475PA79RC91NDFC1B476",
+        "product": {
+          "id": "01M9NK475PA79RC91NDFC1B476",
+          "name": "Pliers",
+          "description": "Nunc vulputate, orci at congue faucibus, enim neque sodales nulla, nec imperdiet augue odio vel nibh. Etiam auctor, ligula quis gravida dictum, mi massa commodo ante, sollicitudin pulvinar nulla justo hendrerit lacus. Vivamus rutrum pharetra molestie. Fusce tristique odio tristique, elementum est eget, porttitor diam. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Maecenas at ligula sed sapien porta pretium. Aenean cursus, magna in blandit consectetur, libero orci aliquet eros, et maximus nunc est eu dolor. Aenean non pellentesque eros. In sodales orci eget orci fringilla, vitae feugiat elit porta. Etiam aliquam, mi pretium tempus mattis, mauris ipsum gravida risus, at tempor nulla ipsum molestie ligula. Ut placerat, urna sit amet tincidunt volutpat, ex orci luctus purus, nec laoreet dolor sapien vel erat.",
+          "price": 12.01,
+          "is_location_offer": false,
+          "is_rental": false,
+          "co2_rating": "D",
+          "in_stock": true,
+          "is_eco_friendly": false
+        }
+      }
+    ]
+  }
+}

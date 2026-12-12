@@ -1,0 +1,47 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Sat, 12 Dec 2026 16:59:44 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 5,
+    "data": [
+      {
+        "id": "01M9NK4765JFZ4GH7FCWE4B7VA",
+        "name": "Workbench with Drawers",
+        "description": "Nulla vitae lacus risus. Phasellus accumsan mi nec consectetur euismod. Donec a finibus quam. Proin id tempus tellus. Etiam vel lectus vel nunc convallis commodo. In massa ante, hendrerit eu ultricies ac, sagittis quis urna. Aliquam porttitor varius mattis. Etiam ac auctor risus, vitae pellentesque enim. Donec convallis est vel tellus dictum rhoncus. Vestibulum suscipit mollis diam, vehicula facilisis libero egestas sed. Mauris at urna aliquet, iaculis dui et, aliquam nunc.",
+        "price": 178.2,
+        "is_location_offer": false,
+        "is_rental": false,
+        "co2_rating": "B",
+        "in_stock": true,
+        "is_eco_friendly": true,
+        "product_image": {
+          "id": "01M9NK475JH004BHM1G9BYAFCJ",
+          "by_name": "Matteo Minoglio",
+          "by_url": "https://unsplash.com/@ilmino",
+          "source_name": "Unsplash",
+          "source_url": "https://unsplash.com/photos/opened-brown-wooden-drawers-m8-NX7WxbpM",
+          "file_name": "workbench02.avif",
+          "title": "Workbench with Drawers"
+        },
+        "category": {
+          "id": "01M9NK475HPNRXKKGQ4ARTBWVP",
+          "name": "Workbench"
+        },
+        "brand": {
+          "id": "01M9NK4709CADPAGKA41SFK0Q4",
+          "name": "ForgeFlex Tools"
+        }
+      },
+      {
+        "id": "01M9NK4765JFZ4GH7FCWE4B7VB",
+        "name": "Wooden Workbench",
+        "description": "Suspendisse non felis urna. Donec iaculis feugiat enim ac digniss... [10552 more chars]

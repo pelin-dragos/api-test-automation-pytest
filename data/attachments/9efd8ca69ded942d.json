@@ -1,0 +1,27 @@
+{
+  "headers": {
+    "host": "localhost:8091",
+    "accept-encoding": "gzip, deflate",
+    "connection": "keep-alive",
+    "user-agent": "python-httpx/0.29.0",
+    "accept": "application/json",
+    "content-length": "339",
+    "content-type": "application/json",
+    "authorization": "***"
+  },
+  "body": {
+    "billing_street": "Main Street 1",
+    "billing_city": "Amsterdam",
+    "billing_state": "NH",
+    "billing_country": "NL",
+    "billing_postal_code": "1011AB",
+    "payment_method": "credit-card",
+    "payment_details": {
+      "credit_card_number": "1111-2222-3333-4444",
+      "expiration_date": "12/2035",
+      "cvv": "123",
+      "card_holder_name": "Jane Doe"
+    },
+    "cart_id": "01m9nk4rdn0az6qjt3sem47zv7"
+  }
+}

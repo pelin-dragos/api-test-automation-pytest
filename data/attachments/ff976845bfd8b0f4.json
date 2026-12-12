@@ -1,0 +1,30 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "no-cache, private",
+    "date": "Sat, 12 Dec 2026 16:59:41 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "id": "01m9nk4c3pc6geczj8qvfqsk1x",
+    "provider": null,
+    "first_name": "Anna",
+    "last_name": "Lee",
+    "phone": "0612345678",
+    "dob": "1990-05-05",
+    "email": "qa.2cbefc0a0b85@example.test",
+    "totp_enabled": false,
+    "created_at": "2026-12-12 16:59:41",
+    "address": {
+      "street": "Main Street 1",
+      "city": "Utrecht",
+      "state": null,
+      "country": "NL",
+      "postal_code": null
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Sat, 12 Dec 2026 16:59:42 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": [
+    {
+      "id": "01M9NK475G1TJHTGCBRD184MMV",
+      "name": "Hand Tools",
+      "slug": "hand-tools",
+      "parent_id": null,
+      "sub_categories": [
+        {
+          "id": "01M9NK475HPNRXKKGQ4ARTBWV9",
+          "name": "Hammer",
+          "slug": "hammer",
+          "parent_id": "01M9NK475G1TJHTGCBRD184MMV",
+          "sub_categories": []
+        },
+        {
+          "id": "01M9NK475HPNRXKKGQ4ARTBWVA",
+          "name": "Hand Saw",
+          "slug": "hand-saw",
+          "parent_id": "01M9NK475G1TJHTGCBRD184MMV",
+          "sub_categories": []
+        },
+        {
+          "id": "01M9NK475HPNRXKKGQ4ARTBWVB",
+          "name": "Wrench",
+          "slug": "wrench",
+          "parent_id": "01M9NK475G1TJHTGCBRD184MMV",
+          "sub_categories": []
+        },
+        {
+          "id": "01M9NK475HPNRXKKGQ4ARTBWVC",
+          "name": "Screwdriver",
+          "slug": "screwdriver",
+          "parent_id": "01M9NK475G1TJHTGCBRD184MMV",
+          "sub_categories": []
+        },
+        {
+          "id": "01M9NK475HPNRXKKGQ4ARTBWVD",
+          "name": "Pliers",
+          "slug": "pliers",
+          "parent_id": "01M9NK475G1TJHTGCBRD184MMV",
+          "sub_categories": []
+        },
+        {
+          "id": "01M9NK475HPNRXKKGQ4ARTBWVE",
+          "name": "Chisels",
+          "slug": "chisels",
+          "parent_id": "01M9NK475G1TJHTGCBRD184MMV",
+          "sub_categories": []
+        },
+        {
+          "id": "01M9NK475HPNRXKKGQ4ARTBWVF",
+          "name": "Measures",
+          "slug": "measures",
+          "parent_id": "01M9NK475G1TJHTGCBRD184MMV",
+          "sub_categories": [... [2270 more chars]
