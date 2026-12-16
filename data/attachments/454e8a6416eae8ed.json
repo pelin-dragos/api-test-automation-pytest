@@ -1,0 +1,45 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Wed, 16 Dec 2026 13:33:15 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "id": "01M9ZGWWKZ8FP3PZXB6CEAGM94",
+    "name": "Combination Pliers",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris viverra felis nec pellentesque feugiat. Donec faucibus arcu maximus, convallis nisl eu, placerat dolor. Morbi finibus neque nec tincidunt pharetra. Sed eget tortor malesuada, mollis enim id, condimentum nisi. In viverra quam at bibendum ultricies. Aliquam quis eros ex. Etiam at pretium massa, ut pharetra tortor. Sed vel metus sem. Suspendisse ac molestie turpis. Duis luctus justo massa, faucibus ornare eros elementum et. Vestibulum quis nisl vitae ante dapibus tempor auctor ut leo. Mauris consectetur et magna at ultricies. Proin a aliquet turpis.",
+    "stock": 25,
+    "price": 14.15,
+    "is_location_offer": false,
+    "is_rental": false,
+    "co2_rating": "D",
+    "brand_id": "01M9ZGWWDC2H7J9XCVRW5C5J67",
+    "category_id": "01M9ZGWWKS8NKKHNPWZFPNBPXH",
+    "product_image_id": "01M9ZGWWKVEVT888RYRNDB8JDN",
+    "in_stock": true,
+    "is_eco_friendly": false,
+    "product_image": {
+      "id": "01M9ZGWWKVEVT888RYRNDB8JDN",
+      "by_name": "Helinton Fantin",
+      "by_url": "https://unsplash.com/@fantin",
+      "source_name": "Unsplash",
+      "source_url": "https://unsplash.com/photos/W8BNwvOvW4M",
+      "file_name": "pliers01.avif",
+      "title": "Combination pliers"
+    },
+    "category": {
+      "id": "01M9ZGWWKS8NKKHNPWZFPNBPXH",
+      "name": "Pliers",
+      "slug": "pliers",
+      "parent_id": "01M9ZGWWKRBGDT7847CNH8YT35"
+    },
+    "brand": {
+      "id": "01M9ZGWWDC2H7J9XCVRW5C5J67",
+      "name": "ForgeFlex Tools"
+    }... [6 more chars]
