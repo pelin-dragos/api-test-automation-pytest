@@ -1,0 +1,25 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Thu, 17 Dec 2026 08:32:59 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": [
+    {
+      "id": "01MA1J3WS9K50421Y0BH8PFA0H",
+      "name": "ForgeFlex Tools",
+      "slug": "forgeflex-tools"
+    },
+    {
+      "id": "01MA1J3WS9K50421Y0BH8PFA0J",
+      "name": "MightyCraft Hardware",
+      "slug": "mightycraft-hardware"
+    }
+  ]
+}

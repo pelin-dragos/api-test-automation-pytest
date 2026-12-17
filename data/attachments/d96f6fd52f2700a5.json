@@ -1,0 +1,33 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Thu, 17 Dec 2026 08:33:03 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 1,
+    "data": [
+      {
+        "id": "01ma1j49bmtdms7hvmyg7e2b3t",
+        "user_id": "01ma1j491dnvtkce4y0pgb1r5n",
+        "name": null,
+        "email": null,
+        "subject": "Mine",
+        "message": "my message",
+        "status": "NEW",
+        "created_at": "2026-12-17 08:33:02"
+      }
+    ],
+    "from": 1,
+    "last_page": 1,
+    "per_page": 15,
+    "to": 1,
+    "total": 1
+  }
+}
