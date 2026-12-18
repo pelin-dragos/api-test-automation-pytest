@@ -1,0 +1,45 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Fri, 18 Dec 2026 08:24:21 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "id": "01ma441360hnvwryyepa00hc5j",
+    "additional_discount_percentage": 15,
+    "lat": null,
+    "lng": null,
+    "cart_items": [
+      {
+        "id": "01ma44136k879d55b558wy6djs",
+        "quantity": 1,
+        "discount_percentage": null,
+        "cart_id": "01ma441360hnvwryyepa00hc5j",
+        "product_id": "01MA440H56VFRK6KBW2QS0CVWF",
+        "product": {
+          "id": "01MA440H56VFRK6KBW2QS0CVWF",
+          "name": "Combination Pliers",
+          "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris viverra felis nec pellentesque feugiat. Donec faucibus arcu maximus, convallis nisl eu, placerat dolor. Morbi finibus neque nec tincidunt pharetra. Sed eget tortor malesuada, mollis enim id, condimentum nisi. In viverra quam at bibendum ultricies. Aliquam quis eros ex. Etiam at pretium massa, ut pharetra tortor. Sed vel metus sem. Suspendisse ac molestie turpis. Duis luctus justo massa, faucibus ornare eros elementum et. Vestibulum quis nisl vitae ante dapibus tempor auctor ut leo. Mauris consectetur et magna at ultricies. Proin a aliquet turpis.",
+          "price": 14.15,
+          "is_location_offer": false,
+          "is_rental": false,
+          "co2_rating": "D",
+          "in_stock": true,
+          "is_eco_friendly": false
+        }
+      },
+      {
+        "id": "01ma441378se29v5gt1hdb0jjt",
+        "quantity": 1,
+        "discount_percentage": null,
+        "cart_id": "01ma441360hnvwryyepa00hc5j",
+        "product_id": "01MA440H6PCWS0GQ7AT1K00CCM",
+        "product": {
+          "id": "01MA440H6PCWS0GQ7AT1K00CCM",
+          "name": "Excava... [632 more chars]
