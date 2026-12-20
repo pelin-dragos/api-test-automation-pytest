@@ -1,0 +1,31 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Sun, 20 Dec 2026 08:18:26 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "billing_street": "Main Street 1",
+    "billing_city": "Amsterdam",
+    "billing_state": "NH",
+    "billing_country": "NL",
+    "billing_postal_code": "1011AB",
+    "user_id": "01ma98fpe03kg4shhfgks00e06",
+    "invoice_date": "2026-12-20T08:18:26.531216Z",
+    "invoice_number": "INV-2026000034",
+    "id": "01ma98fpk5gt4zgq7sgjq94kw6",
+    "created_at": "2026-12-20T08:18:26.000000Z",
+    "subtotal": 40.480000000000004,
+    "total": 40.480000000000004,
+    "additional_discount_percentage": null,
+    "additional_discount_amount": 0,
+    "eco_discount_percentage": 0,
+    "eco_discount_amount": 0
+  }
+}
