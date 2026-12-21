@@ -1,0 +1,47 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Mon, 21 Dec 2026 09:01:37 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "id": "01MABXB6E0KB05JQ0NJZ3GVA9E",
+    "name": "Slip Joint Pliers",
+    "description": "Ut cursus dui non ante convallis, facilisis auctor leo luctus. Maecenas a rhoncus metus. Sed in efficitur dolor, vulputate accumsan odio. Sed ex quam, dictum in fringilla at, vestibulum eu sem. Quisque ante orci, vulputate non porttitor eu, aliquet et nunc. Nunc a rhoncus dui. Nunc ac est non eros scelerisque maximus at a eros. Phasellus sed egestas diam, at tempus erat. Morbi sit amet congue tellus, at accumsan magna. Etiam non ornare nisl, sed luctus nisi. Pellentesque ut odio ut sapien aliquet eleifend.",
+    "stock": 25,
+    "price": 9.17,
+    "is_location_offer": false,
+    "is_rental": false,
+    "co2_rating": "D",
+    "brand_id": "01MABXB68DS07H6WGJRDX1SGSS",
+    "category_id": "01MABXB6DT5TDV2QR9HS6YR9FY",
+    "product_image_id": "01MABXB6DVHB0X40QPM95X8EMR",
+    "in_stock": true,
+    "is_eco_friendly": false,
+    "product_image": {
+      "id": "01MABXB6DVHB0X40QPM95X8EMR",
+      "by_name": "Yasin Hasan",
+      "by_url": "https://unsplash.com/@yasin",
+      "source_name": "Unsplash",
+      "source_url": "https://unsplash.com/photos/dwlxTSpfKXg",
+      "file_name": "pliers05.avif",
+      "title": "Slip joint pliers"
+    },
+    "category": {
+      "id": "01MABXB6DT5TDV2QR9HS6YR9FY",
+      "name": "Pliers",
+      "slug": "pliers",
+      "parent_id": "01MABXB6DR873J0AS2K89V81G6"
+    },
+    "brand": {
+      "id": "01MABXB68DS07H6WGJRDX1SGSS",
+      "name": "MightyCraft Hardware"
+    }
+  }
+}

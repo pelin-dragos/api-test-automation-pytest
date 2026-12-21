@@ -1,0 +1,70 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Mon, 21 Dec 2026 09:01:44 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 1,
+    "data": [
+      {
+        "id": "01mabxbp9qasxsm530pzb6h18r",
+        "user_id": "01mabxbp0kyv5fgefdzxbyxwhs",
+        "name": null,
+        "email": null,
+        "subject": "ACL check",
+        "message": "message",
+        "status": "NEW",
+        "created_at": "2026-12-21 09:01:44",
+        "user": null
+      },
+      {
+        "id": "01mabxbpdpt6dketnr5rrvr47q",
+        "user_id": "01mabxbpbbqgb222yr21xhj06p",
+        "name": null,
+        "email": null,
+        "subject": "Attachment",
+        "message": "message",
+        "status": "NEW",
+        "created_at": "2026-12-21 09:01:44",
+        "user": null
+      },
+      {
+        "id": "01mabxbpgec5q4xd4y1ckmez1b",
+        "user_id": null,
+        "name": null,
+        "email": "visitor.54927e4260@example.test",
+        "subject": "Order question",
+        "message": "Where is my order?",
+        "status": "NEW",
+        "created_at": "2026-12-21 09:01:44",
+        "user": null
+      },
+      {
+        "id": "01mabxbphgfajmf1fkr0360axa",
+        "user_id": null,
+        "name": "Visitor",
+        "email": null,
+        "subject": "Order question",
+        "message": "Where is my order?",
+        "status": "NEW",
+        "created_at": "2026-12-21 09:01:44",
+        "user": null
+      },
+      {
+        "id": "01mabxbpwx147vqmbjv7j6s46f",
+        "user_id": "01mabxbpna0c1tct3b67e5c99p",
+        "name": null,
+        "email": null,
+        "subject": "ACL check",
+        "message": "message",
+        "status": "NEW",
+        "created_at": "2026-12-21 09:01:44",
+        "user": {
+          "id": "01mabxbpna... [4274 more chars]
