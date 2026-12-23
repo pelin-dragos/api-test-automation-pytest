@@ -1,0 +1,70 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Wed, 23 Dec 2026 08:53:14 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 1,
+    "data": [
+      {
+        "id": "01mah1nj70qy4jete9bna731jx",
+        "user_id": "01mah1nhxcg4qes26baes0y51x",
+        "name": null,
+        "email": null,
+        "subject": "ACL check",
+        "message": "message",
+        "status": "NEW",
+        "created_at": "2026-12-23 08:53:14",
+        "user": null
+      },
+      {
+        "id": "01mah1njxe68sbd6tpy042gyed",
+        "user_id": "01mah1njjamerv0n0m4kktyev3",
+        "name": null,
+        "email": null,
+        "subject": "ACL check",
+        "message": "message",
+        "status": "NEW",
+        "created_at": "2026-12-23 08:53:14",
+        "user": {
+          "id": "01mah1njjamerv0n0m4kktyev3",
+          "provider": null,
+          "first_name": "Test",
+          "last_name": "User",
+          "phone": null,
+          "dob": "1990-05-05",
+          "email": "qa.d09e5704ae99@example.test",
+          "totp_enabled": false,
+          "created_at": "2026-12-23 08:53:14",
+          "address": {
+            "street": null,
+            "city": null,
+            "state": null,
+            "country": null,
+            "postal_code": null
+          },
+          "enabled": true,
+          "role": "user",
+          "failed_login_attempts": 0
+        }
+      },
+      {
+        "id": "01mah1ndjzyed5e52kekyfj5zj",
+        "user_id": "01mah1ndga4s8w85pzs16k6p0s",
+        "name": null,
+        "email": null,
+        "subject": "Private",
+        "message": "their message",
+        "status": "RESOLVED",
+        "created_at": "2026-12-23 08:53:09",
+        "user": null
+      },
+      {
+        "id": "01mah1ndkrw9fadk160... [4350 more chars]
