@@ -1,0 +1,39 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Fri, 25 Dec 2026 09:06:17 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "id": "01map76xjgsjjygrrnhgfz8z44",
+    "additional_discount_percentage": null,
+    "lat": null,
+    "lng": null,
+    "cart_items": [
+      {
+        "id": "01map76xjvmhv3zd7f8nemydtf",
+        "quantity": 7,
+        "discount_percentage": null,
+        "cart_id": "01map76xjgsjjygrrnhgfz8z44",
+        "product_id": "01MAP76KNWZ72QGR6952VGJQYZ",
+        "product": {
+          "id": "01MAP76KNWZ72QGR6952VGJQYZ",
+          "name": "Combination Pliers",
+          "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris viverra felis nec pellentesque feugiat. Donec faucibus arcu maximus, convallis nisl eu, placerat dolor. Morbi finibus neque nec tincidunt pharetra. Sed eget tortor malesuada, mollis enim id, condimentum nisi. In viverra quam at bibendum ultricies. Aliquam quis eros ex. Etiam at pretium massa, ut pharetra tortor. Sed vel metus sem. Suspendisse ac molestie turpis. Duis luctus justo massa, faucibus ornare eros elementum et. Vestibulum quis nisl vitae ante dapibus tempor auctor ut leo. Mauris consectetur et magna at ultricies. Proin a aliquet turpis.",
+          "price": 14.15,
+          "is_location_offer": false,
+          "is_rental": false,
+          "co2_rating": "D",
+          "in_stock": true,
+          "is_eco_friendly": false
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Fri, 25 Dec 2026 09:06:16 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 1,
+    "data": [
+      {
+        "id": "01MAP76KPBCTNAB1AJ1DYAQ845",
+        "name": "Excavator",
+        "description": "Aliquam tempus consequat ligula rutrum consequat. Pellentesque quis felis bibendum nunc facilisis vehicula et sed nunc. Pellentesque condimentum at ex id auctor. Suspendisse potenti. Etiam ac finibus lectus. Vestibulum vestibulum nunc dapibus odio tempus iaculis et molestie ex. Etiam scelerisque ipsum justo, sit amet tempor nibh auctor at. Praesent gravida pulvinar urna id congue.",
+        "price": 136.5,
+        "is_location_offer": true,
+        "is_rental": true,
+        "co2_rating": "E",
+        "in_stock": false,
+        "is_eco_friendly": false,
+        "product_image": {
+          "id": "01MAP76KNSWQQFGCVC2XS9PXKG",
+          "by_name": "John Kakuk",
+          "by_url": "https://unsplash.com/@mgnfy",
+          "source_name": "Unsplash",
+          "source_url": "https://unsplash.com/photos/HvvPceHYLOg",
+          "file_name": "excavator01.avif",
+          "title": "Excavator"
+        },
+        "category": {
+          "id": "01MAP76KNQ49BNJNBCEPWMB2Q6",
+          "name": "Drill",
+          "slug": "drill"
+        },
+        "brand": {
+          "id": "01MAP76KGE8YEJK13PH754DYKB",
+          "name": "ForgeFlex Tools"
+        }
+      },
+      {
+        "id": "01MAP76KPCM839G6N6SZMC2ZGF",
+        "name": "Bulldozer",
+        "description": "Maecenas varius suscipit rutrum. Quisque vel egestas mi. Cras gravida vitae ipsum non placerat. Nulla facilisi. Integer vehicula faucibus sollicitudin. Duis volutpat eros in urna interdum, congue luctus l... [2265 more chars]
