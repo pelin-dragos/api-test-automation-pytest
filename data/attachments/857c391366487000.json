@@ -1,0 +1,43 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Sat, 26 Dec 2026 08:45:24 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "name": "QA test product bef31dc2",
+    "description": "Created by the automated tests; safe to delete.",
+    "price": 9.99,
+    "is_location_offer": false,
+    "is_rental": false,
+    "id": "01marrdd3qy36c0tw2tpey5q7b",
+    "in_stock": false,
+    "is_eco_friendly": false,
+    "product_image": {
+      "id": "01MARRCK3TJW8VYANERPC6AR9T",
+      "by_name": "Helinton Fantin",
+      "by_url": "https://unsplash.com/@fantin",
+      "source_name": "Unsplash",
+      "source_url": "https://unsplash.com/photos/W8BNwvOvW4M",
+      "file_name": "pliers01.avif",
+      "title": "Combination pliers"
+    },
+    "category": {
+      "id": "01MARRCK3R1GS8F86KJVTZWAWE",
+      "name": "Pliers",
+      "slug": "pliers",
+      "parent_id": "01MARRCK3QR30461M8AFC7PT2E"
+    },
+    "brand": {
+      "id": "01MARRCJXBPF9GQVG14Y3C24KY",
+      "name": "ForgeFlex Tools",
+      "slug": "forgeflex-tools"
+    }
+  }
+}
