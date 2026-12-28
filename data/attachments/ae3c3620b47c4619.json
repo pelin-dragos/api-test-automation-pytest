@@ -1,0 +1,18 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Mon, 28 Dec 2026 09:55:30 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "product_id": "01MAY16SSY7JBV3H4H4TBETH85",
+    "user_id": "01may1761z7prqwtcpw59ck9dn",
+    "id": "01may1767avcfjr9cmf8na9xwr"
+  }
+}

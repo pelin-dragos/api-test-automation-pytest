@@ -1,0 +1,47 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Mon, 28 Dec 2026 09:55:29 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "id": "01MAY16ST26N4MECBFAHZYYY7H",
+    "name": "Claw Hammer",
+    "description": "Cras pulvinar nisl a quam fringilla tempus. Sed lectus urna, mattis quis arcu eget, aliquam laoreet mauris. Praesent accumsan facilisis eros, ac mattis nulla interdum nec. Phasellus ultrices eu metus in lobortis. Donec ac efficitur orci. Phasellus nulla neque, congue nec tincidunt id, ultrices vel sapien. Curabitur gravida ex leo, laoreet mollis arcu blandit vel.",
+    "stock": 25,
+    "price": 11.48,
+    "is_location_offer": true,
+    "is_rental": false,
+    "co2_rating": "D",
+    "brand_id": "01MAY16SK5B4ZD1DX9QKQRAW5E",
+    "category_id": "01MAY16SSRHXCK7817ZSWM06W4",
+    "product_image_id": "01MAY16SSTXNGCB3CZPMHSMKYQ",
+    "in_stock": true,
+    "is_eco_friendly": false,
+    "product_image": {
+      "id": "01MAY16SSTXNGCB3CZPMHSMKYQ",
+      "by_name": "Andrew George",
+      "by_url": "https://unsplash.com/@andrewjoegeorge",
+      "source_name": "Unsplash",
+      "source_url": "https://unsplash.com/photos/YU2mCvXR0wA",
+      "file_name": "hammer03.avif",
+      "title": "Claw Hammer"
+    },
+    "category": {
+      "id": "01MAY16SSRHXCK7817ZSWM06W4",
+      "name": "Hammer",
+      "slug": "hammer",
+      "parent_id": "01MAY16SSPB213547HRDBZ2R5P"
+    },
+    "brand": {
+      "id": "01MAY16SK5B4ZD1DX9QKQRAW5E",
+      "name": "MightyCraft Hardware"
+    }
+  }
+}
