@@ -1,0 +1,21 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Tue, 29 Dec 2026 09:44:03 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "subject": "ACL check",
+    "message": "message",
+    "user_id": "01mb0jyxvajwk60k3hgft937wj",
+    "status": "NEW",
+    "id": "01mb0jyy5mecwf000e3ff9cp9p",
+    "created_at": "2026-12-29 09:44:03"
+  }
+}
