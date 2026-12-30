@@ -1,0 +1,18 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Wed, 30 Dec 2026 09:27:14 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "name": "QA test category",
+    "slug": "qa-94d7660f96",
+    "id": "01mb34cvj4pd0jkd985yz9s51e"
+  }
+}

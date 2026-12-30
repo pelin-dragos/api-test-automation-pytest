@@ -1,0 +1,21 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Wed, 30 Dec 2026 09:27:00 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "subject": "Replies",
+    "message": "message",
+    "user_id": "01mb34cdk5575eqp0ddg1x13tn",
+    "status": "NEW",
+    "id": "01mb34cdpc9z11qczhs6eyjsst",
+    "created_at": "2026-12-30 09:27:00"
+  }
+}

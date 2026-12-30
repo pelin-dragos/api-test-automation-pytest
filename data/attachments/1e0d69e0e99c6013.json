@@ -1,0 +1,22 @@
+{
+  "headers": {
+    "host": "localhost:8091",
+    "accept-encoding": "gzip, deflate",
+    "connection": "keep-alive",
+    "user-agent": "python-httpx/0.29.0",
+    "accept": "application/json",
+    "content-length": "287",
+    "content-type": "application/json",
+    "authorization": "***"
+  },
+  "body": {
+    "name": "QA test product 9cc62e92",
+    "description": "Created by the automated tests; safe to delete.",
+    "price": 9.99,
+    "category_id": "01MB34BXV3RKM6HHXDDVDR6C81",
+    "brand_id": "01MB34BXKRGHMPTZ7AVGC7HDGD",
+    "is_location_offer": false,
+    "is_rental": false,
+    "product_image_id": "01MB34BXV6H7JJ35BKKMWM4TBF"
+  }
+}
