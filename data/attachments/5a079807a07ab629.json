@@ -1,0 +1,48 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Fri, 01 Jan 2027 09:53:53 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 2,
+    "data": [
+      {
+        "id": "01MB8APQBPTT12ZFH1JMQYBYBX",
+        "name": "Swiss Woodcarving Chisels",
+        "description": "Aliquam hendrerit interdum quam sed aliquam. Donec finibus ligula nec nisi bibendum, et bibendum tortor pharetra. Pellentesque eu dui suscipit, maximus risus vitae, rutrum orci. Sed dolor quam, elementum eu erat vel, venenatis eleifend tortor. Sed posuere posuere efficitur. Nam sit amet tortor id metus bibendum lobortis et sit amet odio. Aenean ultricies sapien eget risus lacinia porttitor. Vivamus lorem elit, consequat in sem non, dapibus lacinia justo. Aliquam erat volutpat.",
+        "price": 22.96,
+        "is_location_offer": false,
+        "is_rental": false,
+        "co2_rating": "D",
+        "in_stock": true,
+        "is_eco_friendly": false,
+        "product_image": {
+          "id": "01MB8APQB0WKJ6JEVA9WX2YV60",
+          "by_name": "Clay Banks",
+          "by_url": "https://unsplash.com/@claybanks",
+          "source_name": "Unsplash",
+          "source_url": "https://unsplash.com/photos/brown-wooden-handled-stainless-steel-fork-and-bread-knife-PHO_ilA8dGg",
+          "file_name": "chisels03.avif",
+          "title": "Chisel"
+        },
+        "category": {
+          "id": "01MB8APQAYYYZ0DJYW80NY2CEC",
+          "name": "Chisels",
+          "slug": "chisels"
+        },
+        "brand": {
+          "id": "01MB8APQ3KG0NFBSQ9TETCXJ93",
+          "name": "ForgeFlex Tools"
+        }
+      },
+      {
+        "id": "01MB8APQBZVVMMZB5KY7T4ADY1",
+        "name": "Super-thin Protection Gloves",
+        "description": "Quisque q... [11991 more chars]

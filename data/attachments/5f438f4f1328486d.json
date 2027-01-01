@@ -1,0 +1,48 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Fri, 01 Jan 2027 09:54:03 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "id": "01mb8aqcpk9cpcg9ej512t6tms",
+    "invoice_date": "2027-01-01 09:54:03",
+    "additional_discount_percentage": null,
+    "additional_discount_amount": 0,
+    "eco_discount_percentage": 0,
+    "eco_discount_amount": 0,
+    "invoice_number": "INV-2027000019",
+    "billing_street": "Main Street 1",
+    "billing_city": "Amsterdam",
+    "billing_state": "NH",
+    "billing_country": "NL",
+    "billing_postal_code": "1011AB",
+    "subtotal": 77.46,
+    "total": 77.46,
+    "status": "AWAITING_FULFILLMENT",
+    "status_message": null,
+    "is_guest": 0,
+    "customer_email": null,
+    "customer_first_name": null,
+    "customer_last_name": null,
+    "created_at": "2027-01-01T09:54:03.000000Z",
+    "user_id": "01mb8aqchhwpf40jz1d412r72m",
+    "invoicelines": [
+      {
+        "id": "01mb8aqcptk146eggjzccka9vm",
+        "invoice_id": "01mb8aqcpk9cpcg9ej512t6tms",
+        "product_id": "01MB8APQB7W4DAPRJTV2Z7KXWQ",
+        "unit_price": 48.41,
+        "quantity": 2,
+        "discount_percentage": 20,
+        "discounted_price": "38.73",
+        "product": {
+          "id": "01MB8APQB7W4DAPRJTV2Z7KXWQ",
+          "name": "Bolt Cutters",
+          "description": "Aliquam viverra scelerisque tempus. Ut vehicula, ex sed elementum rhoncus, sem neque vehicula turpis, sit amet accumsan mauris justo non magna. Cras ut vulputate lectus, sit amet sollicitudin enim. Quisque sit amet turpis ut orci pulvinar vestibulum non at velit. Quisque ultrices malesuada felis non rutrum. Sed molestie lobortis nisl, in varius arcu dictum vel. In sit amet fringilla orci. Quisque ac magna dui. Nam pulvinar nulla s... [825 more chars]

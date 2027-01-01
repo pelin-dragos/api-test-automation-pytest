@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "no-cache, private",
+    "date": "Fri, 01 Jan 2027 09:53:54 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "error": "SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry 'qa.13f06f5e0caf@example.test' for key 'users_email_unique' (Connection: mysql, SQL: update `users` set `first_name` = Anna, `last_name` = Lee, `street` = Main Street 1, `city` = Utrecht, `country` = NL, `phone` = 0612345678, `email` = qa.13f06f5e0caf@example.test, `users`.`updated_at` = 2027-01-01 09:53:54 where `id` = 01mb8aq3ze9zhkxygpz9t7g2ch)"
+  }
+}
