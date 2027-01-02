@@ -1,0 +1,66 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Sat, 02 Jan 2027 09:16:35 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 1,
+    "data": [
+      {
+        "id": "01mbatzgb6mr2ntzga68pe3aeb",
+        "user_id": null,
+        "name": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "email": "visitor.68f62518d3@example.test",
+        "subject": "Order question",
+        "message": "Where is my order?",
+        "status": "NEW",
+        "created_at": "2027-01-02 09:16:35",
+        "user": null
+      },
+      {
+        "id": "01mbatzgctnsphf64fmy6y9q0b",
+        "user_id": null,
+        "name": "Visitor",
+        "email": "visitor.2e8087f607@example.test",
+        "subject": "Markup",
+        "message": "<script>alert(1)</script>",
+        "status": "NEW",
+        "created_at": "2027-01-02 09:16:35",
+        "user": null
+      },
+      {
+        "id": "01mbatzgwg0nze2z1vc1nb2m1f",
+        "user_id": "01mbatzgmt6k0j3f0km6m43cvn",
+        "name": null,
+        "email": null,
+        "subject": "Mine",
+        "message": "my message",
+        "status": "NEW",
+        "created_at": "2027-01-02 09:16:35",
+        "user": {
+          "id": "01mbatzgmt6k0j3f0km6m43cvn",
+          "provider": null,
+          "first_name": "Test",
+          "last_name": "User",
+          "phone": null,
+          "dob": "1990-05-05",
+          "email": "qa.e31a4aa5f682@example.test",
+          "totp_enabled": false,
+          "created_at": "2027-01-02 09:16:35",
+          "address": {
+            "street": null,
+            "city": null,
+            "state": null,
+            "country": null,
+            "postal_code": null
+          },
+          "enabled": true,
+          "role": "user",
+     ... [3391 more chars]

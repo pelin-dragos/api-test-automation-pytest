@@ -1,0 +1,30 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "no-cache, private",
+    "date": "Sat, 02 Jan 2027 09:16:32 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "id": "01mbatzdye666k41jq1sqkvx51",
+    "provider": null,
+    "first_name": "Test",
+    "last_name": "User",
+    "phone": null,
+    "dob": "1990-05-05",
+    "email": "qa.ae80d4d32e3b@example.test",
+    "totp_enabled": false,
+    "created_at": "2027-01-02 09:16:32",
+    "address": {
+      "street": null,
+      "city": null,
+      "state": null,
+      "country": null,
+      "postal_code": null
+    }
+  }
+}

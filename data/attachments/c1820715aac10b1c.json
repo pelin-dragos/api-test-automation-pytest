@@ -1,0 +1,67 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Sat, 02 Jan 2027 09:16:31 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": [
+    {
+      "id": "01MBATZ51CCQ32K18J7GBBJ1XG",
+      "name": "Hand Tools",
+      "slug": "hand-tools",
+      "parent_id": null,
+      "sub_categories": [
+        {
+          "id": "01MBATZ51EMMS8NWQ6NFG8FW7C",
+          "name": "Hammer",
+          "slug": "hammer",
+          "parent_id": "01MBATZ51CCQ32K18J7GBBJ1XG",
+          "sub_categories": []
+        },
+        {
+          "id": "01MBATZ51EMMS8NWQ6NFG8FW7D",
+          "name": "Hand Saw",
+          "slug": "hand-saw",
+          "parent_id": "01MBATZ51CCQ32K18J7GBBJ1XG",
+          "sub_categories": []
+        },
+        {
+          "id": "01MBATZ51EMMS8NWQ6NFG8FW7E",
+          "name": "Wrench",
+          "slug": "wrench",
+          "parent_id": "01MBATZ51CCQ32K18J7GBBJ1XG",
+          "sub_categories": []
+        },
+        {
+          "id": "01MBATZ51EMMS8NWQ6NFG8FW7F",
+          "name": "Screwdriver",
+          "slug": "screwdriver",
+          "parent_id": "01MBATZ51CCQ32K18J7GBBJ1XG",
+          "sub_categories": []
+        },
+        {
+          "id": "01MBATZ51EMMS8NWQ6NFG8FW7G",
+          "name": "Pliers",
+          "slug": "pliers",
+          "parent_id": "01MBATZ51CCQ32K18J7GBBJ1XG",
+          "sub_categories": []
+        },
+        {
+          "id": "01MBATZ51EMMS8NWQ6NFG8FW7H",
+          "name": "Chisels",
+          "slug": "chisels",
+          "parent_id": "01MBATZ51CCQ32K18J7GBBJ1XG",
+          "sub_categories": []
+        },
+        {
+          "id": "01MBATZ51EMMS8NWQ6NFG8FW7J",
+          "name": "Measures",
+          "slug": "measures",
+          "parent_id": "01MBATZ51CCQ32K18J7GBBJ1XG",
+          "sub_categories": [... [2270 more chars]

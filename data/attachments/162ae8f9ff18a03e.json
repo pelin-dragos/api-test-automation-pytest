@@ -1,0 +1,29 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Sat, 02 Jan 2027 09:16:33 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "first_name": "Test",
+    "last_name": "User",
+    "email": "qa.23e809ea9ea9@example.test",
+    "dob": "1990-05-05",
+    "phone": "0612345678",
+    "id": "01mbatzeq6b5ezjh5zjjbhjwsx",
+    "created_at": "2027-01-02 09:16:33",
+    "address": {
+      "street": "Main Street 1",
+      "city": "Utrecht",
+      "state": null,
+      "country": "NL",
+      "postal_code": null
+    }
+  }
+}

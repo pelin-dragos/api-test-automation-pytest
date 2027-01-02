@@ -1,0 +1,48 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Sat, 02 Jan 2027 09:16:34 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "current_page": 4,
+    "data": [
+      {
+        "id": "01MBATZ51Y2B8AFPN5Y5K8QP6M",
+        "name": "Adjustable Wrench",
+        "description": "Praesent ullamcorper suscipit arcu eget interdum. Praesent bibendum molestie turpis eu lobortis. Curabitur feugiat lacus a pharetra volutpat. Vivamus et vehicula nulla. Donec vulputate mauris vitae pharetra maximus. Donec rhoncus dolor ante, in bibendum enim ultrices vitae. Curabitur ultricies, ex id aliquam sollicitudin, leo turpis posuere mauris, eget placerat ipsum nisi ac nunc. Pellentesque dapibus est id pellentesque maximus. Nunc consectetur, ex vel interdum ultricies, nisl dui cursus odio, a faucibus felis massa id massa.",
+        "price": 20.33,
+        "is_location_offer": false,
+        "is_rental": false,
+        "co2_rating": "D",
+        "in_stock": true,
+        "is_eco_friendly": false,
+        "product_image": {
+          "id": "01MBATZ51GJ9TDN3WPHCGVH06Z",
+          "by_name": "Recha Oktaviani",
+          "by_url": "https://unsplash.com/@rechaoktaviani",
+          "source_name": "Unsplash",
+          "source_url": "https://unsplash.com/photos/t__61ap00Mc",
+          "file_name": "wrench01.avif",
+          "title": "Adjustable wrench"
+        },
+        "category": {
+          "id": "01MBATZ51EMMS8NWQ6NFG8FW7E",
+          "name": "Wrench",
+          "slug": "wrench"
+        },
+        "brand": {
+          "id": "01MBATZ4V09PJPM0G5WPPAS82M",
+          "name": "ForgeFlex Tools"
+        }
+      },
+      {
+        "id": "01MBATZ528E3QG0SS88V0PVY4F",
+        "name": "Protective Gloves",
+        "description": "Vivamus vitae n... [12162 more chars]

@@ -1,0 +1,21 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Sat, 02 Jan 2027 09:16:38 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "subject": "Reopen",
+    "message": "message",
+    "user_id": "01mbatzk778720q6gfb4j4c9b4",
+    "status": "NEW",
+    "id": "01mbatzka1pdjnshvs5fpabw33",
+    "created_at": "2027-01-02 09:16:38"
+  }
+}

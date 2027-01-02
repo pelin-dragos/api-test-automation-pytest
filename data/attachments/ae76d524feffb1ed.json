@@ -1,0 +1,21 @@
+{
+  "headers": {
+    "server": "nginx",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "charset": "utf-8",
+    "cache-control": "no-cache, private",
+    "date": "Sat, 02 Jan 2027 09:16:37 GMT",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Disposition"
+  },
+  "body": {
+    "subject": "Workflow",
+    "message": "message",
+    "user_id": "01mbatzjvcsf52g8zeptwb9er7",
+    "status": "NEW",
+    "id": "01mbatzjy55t80ac8y1acmwfa7",
+    "created_at": "2027-01-02 09:16:37"
+  }
+}
